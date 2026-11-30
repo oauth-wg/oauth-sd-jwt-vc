@@ -301,7 +301,11 @@ type `urn:example:eudi:pid` that receives an SD-JWT VC with a `vct` value of
 requested type.
 
 When the type in `vct` is derived from, extends, or is otherwise meant to be accepted
-as one or more general types, the Issuer should list those types in `aka_vcts`.
+as one or more general types, the Issuer SHOULD list those types in `aka_vcts`.
+An Issuer can omit such a type if the SD-JWT VC is not meant to be accepted as that
+type, for example when the type in `vct` extends another type only to inherit its
+Type Metadata. Holders and Verifiers requesting or expecting an omitted type do not
+treat the SD-JWT VC as being of that type.
 
 The content in (#example-with-aka-vcts) shows an excerpt of an Unsecured
 Payload using the `aka_vcts` claim to express this example.
