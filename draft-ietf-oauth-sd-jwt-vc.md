@@ -1408,7 +1408,7 @@ credentials, temporary server outages, or denial-of-service attacks on the
 metadata server.
 
 Consumers should therefore implement a local cache as described in
-(#retrieval-from-local-cache) if possible. Such a cache MAY be populated with metadata before
+(#retrieval-from-local-cache) if possible. Such a cache can be populated with metadata before
 the credential is used.
 
 These measures allow the Consumers to continue to function even if
