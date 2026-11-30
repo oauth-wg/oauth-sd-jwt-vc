@@ -21,13 +21,13 @@ rules to express Verifiable Digital Credentials with JSON payloads with and with
 <!-- Generator version information:
   xml2rfc 3.35.0
     Python 3.14.10
-    ConfigArgParse 1.9.0
+    ConfigArgParse 1.10.1
     google-i18n-address 3.1.1
     intervaltree 3.2.1
     Jinja2 3.1.6
     lxml 6.1.1
     natsort 8.4.0
-    platformdirs 4.14.3
+    platformdirs 4.14.7
     pycountry 24.6.1
     PyYAML 6.0.3
     requests 2.33.1
@@ -1051,7 +1051,7 @@ svg {
 </tr></thead>
 <tfoot><tr>
 <td class="left">Terbu, et al.</td>
-<td class="center">Expires 20 May 2027</td>
+<td class="center">Expires 3 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1067,12 +1067,12 @@ svg {
 <a href="https://www.rfc-editor.org/rfc/rfc7800" class="eref">7800</a> (if approved)</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-11-16" class="published">16 November 2026</time>
+<time datetime="2026-11-30" class="published">30 November 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-05-20">20 May 2027</time></dd>
+<dd class="expires"><time datetime="2027-06-03">3 June 2027</time></dd>
 <dt class="label-authors">Authors:</dt>
 <dd class="authors">
 <div class="author">
@@ -1127,7 +1127,7 @@ rules to express Verifiable Digital Credentials with JSON payloads with and with
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 20 May 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 3 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
@@ -1697,7 +1697,11 @@ type <code>urn:example:eudi:pid</code> that receives an SD-JWT VC with a <code>v
 <code>["urn:example:eudi:pid"]</code> that the received credential is also of the
 requested type.<a href="#section-2.2.2.2-3" class="pilcrow">¶</a></p>
 <p id="section-2.2.2.2-4">When the type in <code>vct</code> is derived from, extends, or is otherwise meant to be accepted
-as one or more general types, the Issuer SHOULD list those types in <code>aka_vcts</code>.<a href="#section-2.2.2.2-4" class="pilcrow">¶</a></p>
+as one or more general types, the Issuer SHOULD list those types in <code>aka_vcts</code>.
+An Issuer can omit such a type if the SD-JWT VC is not meant to be accepted as that
+type, for example when the type in <code>vct</code> extends another type only to inherit its
+Type Metadata. Holders and Verifiers requesting or expecting an omitted type do not
+treat the SD-JWT VC as being of that type.<a href="#section-2.2.2.2-4" class="pilcrow">¶</a></p>
 <p id="section-2.2.2.2-5">The content in <a href="#example-with-aka-vcts" class="auto internal xref">Figure 4</a> shows an excerpt of an Unsecured
 Payload using the <code>aka_vcts</code> claim to express this example.<a href="#section-2.2.2.2-5" class="pilcrow">¶</a></p>
 <span id="name-example-unsecured-payload-e"></span><div id="example-with-aka-vcts">
@@ -2036,9 +2040,9 @@ cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9jcmVkZW50aWFscy5leGFtcGxl
 LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
 bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
 QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.CQkb_
-YgavL5RyQ8yywZk9LrdhNrXMI_56AROY6asaM2rnHpuloGkVRGsjxVRwQD1dwM5R3t17
-RzU8kLKsrZL2Q~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
+eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.m_Cml
+fzi2Z9JzBhUeQQAmi7M_seOTPjhi1p-Y6YizTWtt_JZ6Va-XpWuQ9OJSVaaQK4f-lcXT
+ZZyrKEOn84Hew~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
 AiSm9obiJd~WyJlbHVWNU9nM2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgI
 kRvZSJd~WyI2SWo3dE0tYTVpVlBHYm9TNXRtdlZBIiwgImVtYWlsIiwgImpvaG5kb2VA
 ZXhhbXBsZS5jb20iXQ~WyJlSThaV205UW5LUHBOUGVOZW5IZGhRIiwgInBob25lX251b
@@ -2084,17 +2088,17 @@ cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9jcmVkZW50aWFscy5leGFtcGxl
 LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
 bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
 QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.CQkb_
-YgavL5RyQ8yywZk9LrdhNrXMI_56AROY6asaM2rnHpuloGkVRGsjxVRwQD1dwM5R3t17
-RzU8kLKsrZL2Q~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
+eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.m_Cml
+fzi2Z9JzBhUeQQAmi7M_seOTPjhi1p-Y6YizTWtt_JZ6Va-XpWuQ9OJSVaaQK4f-lcXT
+ZZyrKEOn84Hew~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
 B0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9BIiwgImFkZHJlc3MiLCB7InN0cmV
 ldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxvY2FsaXR5IjogIkFueXRvd24iLCA
 icmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnkiOiAiVVMifV0~eyJhbGciOiAiRVM
 yNTYiLCAidHlwIjogImtiK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZC
-I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTQ4MjU0Mz
-UsICJzZF9oYXNoIjogIjIzalpfV2tvakVtQmJzaG9rM1JXS2t1ekNTQzRjc0lMWF9kUX
-U2NUJhaW8ifQ.uFTp6A3O3wRsXNnSGKiMKpQDcHHDgwYZt33OgWpJR0XOWIxjLU2UpMD
-LgeUDuQRRULXtEA7H0M6LV1f9u6ThQA
+I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzM3OT
+IsICJzZF9oYXNoIjogIjNoYUJjN3cyTGFhSkpZa0FJTkJhdWdiVjZmcGVaUVhOVkRqYW
+J2dk56NEUifQ.0TTLO8VyqBHghcQ_yxVSBPL5kxwCciFTAOEqpaIHCwRD3erIgfWItJd
+wRswNDTP28mwR3wUVGUnl9fSL-KGJXA
 
 </pre>
 </div>
@@ -2151,8 +2155,8 @@ laVVRd1k5UXF4SSIsICJqc3U5eVZ1bHdRUWxoRmxNXzNKbHpNYVNGemdsaFFHMERwZmF
 5UXdMVUs0Il0sICJpc3MiOiAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pc3N1ZXIiLCAiaWF
 0IjogMTY4MzAwMDAwMCwgImV4cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9
 jcmVkZW50aWFscy5leGFtcGxlLmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9
-hbGciOiAic2hhLTI1NiJ9.QVr2pm40czAH84GzwA8ntFC2B8BI-HMpsW2kXeCwk06diW
-6V-51Di-yBa6RpTeQLypKC6OdAPX8o4Y4a9M3anw~WyJsa2x4RjVqTVlsR1RQVW92TU5
+hbGciOiAic2hhLTI1NiJ9.SUZayqcNdouO894OWtVGHE8Svi_DnvK11CphxM7U0FuXyd
+gFGgdXcr2oNLLYKw_TopwAV3CLlZFNlRavu-CfkQ~WyJsa2x4RjVqTVlsR1RQVW92TU5
 JdkNBIiwgImlzX292ZXJfNjUiLCB0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9B
 IiwgImFkZHJlc3MiLCB7InN0cmVldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxv
 Y2FsaXR5IjogIkFueXRvd24iLCAicmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnki
@@ -2236,7 +2240,7 @@ This specification defines the following two mechanisms:<a href="#section-2.5-2"
             <p id="section-2.5-3.1.1">JWT VC Issuer Metadata: A mechanism to retrieve the Issuer's public key using web-based resolution. When the value of the <code>iss</code> claim of the Issuer-signed JWT is an HTTPS URI, the recipient obtains the public key using the keys from JWT VC Issuer Metadata as defined in <a href="#jwt-vc-issuer-metadata" class="auto internal xref">Section 4</a>.<a href="#section-2.5-3.1.1" class="pilcrow">¶</a></p>
 </li>
           <li class="normal" id="section-2.5-3.2">
-            <p id="section-2.5-3.2.1">Inline X.509 Certificates: A mechanism to retrieve the Issuer's public key using the X.509 certificate chain in the SD-JWT header. When the protected header of the Issuer-signed JWT contains the <code>x5c</code> parameter (<span><a href="https://rfc-editor.org/rfc/rfc7515#section-4.1.6" class="relref">Section 4.1.6</a> of [<a href="#RFC7515" class="cite xref">RFC7515</a>]</span>), the recipient uses the public key from the end-entity certificate of the certificates from that <code>x5c</code> header parameter and validates the X.509 certificate chain according to <span><a href="https://rfc-editor.org/rfc/rfc7515#section-4.1.6" class="relref">Section 4.1.6</a> of [<a href="#RFC7515" class="cite xref">RFC7515</a>]</span> and <span>[<a href="#RFC5280" class="cite xref">RFC5280</a>]</span> against a trust anchor permitted for the Issuer according to policy (a certificate in the <code>x5c</code> header parameter is not a trust anchor merely because it is included there). In this case, the Issuer of the Verifiable Digital Credential is the subject of the end-entity certificate. An <code>iss</code> claim, if present, is not authenticated by this mechanism (see below); a recipient MAY reject an SD-JWT VC whose <code>iss</code> value is not bound to the end-entity certificate according to its policy, and Issuers using this mechanism SHOULD NOT include an <code>iss</code> claim without such a binding.<a href="#section-2.5-3.2.1" class="pilcrow">¶</a></p>
+            <p id="section-2.5-3.2.1">Inline X.509 Certificates: A mechanism to retrieve the Issuer's public key using the X.509 certificate chain in the SD-JWT header. When the protected header of the Issuer-signed JWT contains the <code>x5c</code> parameter (<span><a href="https://rfc-editor.org/rfc/rfc7515#section-4.1.6" class="relref">Section 4.1.6</a> of [<a href="#RFC7515" class="cite xref">RFC7515</a>]</span>), the recipient uses the public key from the end-entity certificate of the certificates from that <code>x5c</code> header parameter and validates the X.509 certificate chain according to <span><a href="https://rfc-editor.org/rfc/rfc7515#section-4.1.6" class="relref">Section 4.1.6</a> of [<a href="#RFC7515" class="cite xref">RFC7515</a>]</span> and <span>[<a href="#RFC5280" class="cite xref">RFC5280</a>]</span> against a trust anchor permitted for the Issuer according to policy (a certificate in the <code>x5c</code> header parameter is not a trust anchor merely because it is included there). In this case, the Issuer of the Verifiable Digital Credential is the subject of the end-entity certificate. An <code>iss</code> claim, if present, is not authenticated by this mechanism (see below); a recipient MAY reject an SD-JWT VC whose <code>iss</code> value is not bound to the end-entity certificate according to its policy, and Issuers using this mechanism should not include an <code>iss</code> claim without such a binding.<a href="#section-2.5-3.2.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
 <p id="section-2.5-4">An SD-JWT VC can carry the inputs for more than one mechanism, for example both an HTTPS <code>iss</code> value and an <code>x5c</code> header parameter. The recipient's policy determines which mechanism applies to an Issuer; the SD-JWT VC does not. The Issuer is identified as defined by the mechanism in use. A recipient MUST NOT treat inputs of other mechanisms as identifying the Issuer unless its policy binds them to that identity, for example an <code>iss</code> value to the end-entity certificate through a Subject Alternative Name (<span><a href="https://rfc-editor.org/rfc/rfc5280#section-4.2.1.6" class="relref">Section 4.2.1.6</a> of [<a href="#RFC5280" class="cite xref">RFC5280</a>]</span>) or a configured mapping, and the recipient has verified that binding.<a href="#section-2.5-4" class="pilcrow">¶</a></p>
@@ -2286,7 +2290,7 @@ document or resource before processing it.<a href="#section-3-5" class="pilcrow"
 <p id="section-3-6">Unless a document can be cached indefinitely based on integrity metadata as
 described in <a href="#retrieval-from-local-cache" class="auto internal xref">Section 5.3.4</a>, the freshness and reuse of
 retrieved documents and resources is governed by the HTTP caching model
-<span>[<a href="#RFC9111" class="cite xref">RFC9111</a>]</span>. Issuers and Publishers SHOULD include an explicit freshness
+<span>[<a href="#RFC9111" class="cite xref">RFC9111</a>]</span>. Issuers and Publishers should include an explicit freshness
 lifetime (e.g., a <code>Cache-Control: max-age</code> response directive) in their
 responses.<a href="#section-3-6" class="pilcrow">¶</a></p>
 </section>
@@ -2630,7 +2634,7 @@ metadata uniquely identifies the content of the document, such a cache MAY be
 used regardless of any caching directives (such as <code>no-store</code>) in the HTTP
 response. Otherwise, the Consumer MUST determine how long the Type Metadata can
 be cached and reused according to the HTTP caching model defined in <span>[<a href="#RFC9111" class="cite xref">RFC9111</a>]</span>.
-Publishers SHOULD therefore include an explicit freshness lifetime (e.g., a
+Publishers should therefore include an explicit freshness lifetime (e.g., a
 <code>Cache-Control: max-age</code> response directive) in Type Metadata responses, as
 described in <a href="#http-retrieval" class="auto internal xref">Section 3</a>.<a href="#section-5.3.4-1" class="pilcrow">¶</a></p>
 </section>
@@ -2849,7 +2853,7 @@ be used in any other part of the SVG template, e.g., in attributes or comments.<
 <p id="section-5.5.1.2.2-3">A consuming application MUST ensure that all special characters in the claim
 values are properly escaped before inserting them into the SVG template.
 If invalid XML characters are present in the claim values, the consuming application
-SHOULD reject and not render the SVG template. At least the following characters MUST be escaped:<a href="#section-5.5.1.2.2-3" class="pilcrow">¶</a></p>
+should reject and not render the SVG template. At least the following characters MUST be escaped:<a href="#section-5.5.1.2.2-3" class="pilcrow">¶</a></p>
 <ul class="compact">
 <li class="compact" id="section-5.5.1.2.2-4.1">
                   <code>&amp;</code> as <code>&amp;amp;</code><a href="#section-5.5.1.2.2-4.1" class="pilcrow">¶</a>
@@ -2868,11 +2872,11 @@ SHOULD reject and not render the SVG template. At least the following characters
 </li>
               </ul>
 <p id="section-5.5.1.2.2-5">If the <code>svg_id</code> is not present in the claim metadata, the consuming application
-SHOULD reject and not render the SVG template. If the <code>svg_id</code> is present in the
+should reject and not render the SVG template. If the <code>svg_id</code> is present in the
 claim metadata, but the claim is not present in the credential, the placeholder
 MUST be replaced with an empty string or a string appropriate to indicate that
 the value is absent. If the <code>path</code> of the claim metadata object selects more than
-one value, the consuming application SHOULD reject and not render the SVG template.<a href="#section-5.5.1.2.2-5" class="pilcrow">¶</a></p>
+one value, the consuming application should reject and not render the SVG template.<a href="#section-5.5.1.2.2-5" class="pilcrow">¶</a></p>
 <p id="section-5.5.1.2.2-6">The example in <a href="#example-svg-template" class="auto internal xref">Figure 18</a> shows a minimal SVG with one placeholder
 using the <code>svg_id</code> value <code>address_street_address</code> which is defined in the
 example in <a href="#ExampleTypeMetadata" class="auto internal xref">Appendix A.2</a>.<a href="#section-5.5.1.2.2-6" class="pilcrow">¶</a></p>
@@ -3399,10 +3403,10 @@ attacks.<a href="#section-7.1-3" class="pilcrow">¶</a></p>
 HTTPS and therefore also remain reachable by web browsers and other clients
 that do not implement this specification. To limit the risk of these documents
 and resources being misinterpreted or used as active content in such contexts
-(see Section 4.13 of <span>[<a href="#RFC9205" class="cite xref">RFC9205</a>]</span>), Issuers and Publishers SHOULD include an
+(see Section 4.13 of <span>[<a href="#RFC9205" class="cite xref">RFC9205</a>]</span>), Issuers and Publishers should include an
 <code>X-Content-Type-Options: nosniff</code> response header field to prevent clients
 from interpreting a response as a different media type than declared, and
-SHOULD include a restrictive <code>Content-Security-Policy</code> response header field
+should include a restrictive <code>Content-Security-Policy</code> response header field
 (e.g., <code>default-src 'none'</code>) so that content such as SVG templates is not
 granted access to active content capabilities when opened directly in a
 browser.<a href="#section-7.2-1" class="pilcrow">¶</a></p>
@@ -3453,8 +3457,8 @@ metadata are described. Methods relying on a network connection may fail due to
 network issues or unavailability of a network connection due to offline usage of
 credentials, temporary server outages, or denial-of-service attacks on the
 metadata server.<a href="#section-7.5-1" class="pilcrow">¶</a></p>
-<p id="section-7.5-2">Consumers SHOULD therefore implement a local cache as described in
-<a href="#retrieval-from-local-cache" class="auto internal xref">Section 5.3.4</a> if possible. Such a cache MAY be populated with metadata before
+<p id="section-7.5-2">Consumers should therefore implement a local cache as described in
+<a href="#retrieval-from-local-cache" class="auto internal xref">Section 5.3.4</a> if possible. Such a cache can be populated with metadata before
 the credential is used.<a href="#section-7.5-2" class="pilcrow">¶</a></p>
 <p id="section-7.5-3">These measures allow the Consumers to continue to function even if
 the metadata server is temporarily unavailable and avoid privacy issues as
@@ -3517,8 +3521,8 @@ from, that type.<a href="#section-7.7-4" class="pilcrow">¶</a></p>
 <a href="#section-7.8" class="section-number selfRef">7.8. </a><a href="#name-trust-in-type-metadata" class="section-name selfRef">Trust in Type Metadata</a>
         </h3>
 <p id="section-7.8-1">Type Metadata associated with an SD-JWT VC, e.g., rendering metadata, is asserted by the Publisher of the Type Metadata and trust in this metadata depends on the trust relationship between its Publisher and the Consumer. A Consumer MUST NOT assume that Type Metadata is accurate or meaningful unless the Publisher is recognized as authoritative for the type in question.<a href="#section-7.8-1" class="pilcrow">¶</a></p>
-<p id="section-7.8-2">Ecosystems SHOULD define governance or accreditation mechanisms that specify which Publishers are authorized to provide Type Metadata for specific verifiable digital credential types and under what conditions such metadata can be relied upon.<a href="#section-7.8-2" class="pilcrow">¶</a></p>
-<p id="section-7.8-3">Consumers SHOULD treat with reduced trust any Type Metadata if the Publisher is not accredited or otherwise trusted within the applicable ecosystem.<a href="#section-7.8-3" class="pilcrow">¶</a></p>
+<p id="section-7.8-2">Ecosystems should define governance or accreditation mechanisms that specify which Publishers are authorized to provide Type Metadata for specific verifiable digital credential types and under what conditions such metadata can be relied upon.<a href="#section-7.8-2" class="pilcrow">¶</a></p>
+<p id="section-7.8-3">Consumers should treat with reduced trust any Type Metadata if the Publisher is not accredited or otherwise trusted within the applicable ecosystem.<a href="#section-7.8-3" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="use-of-data-uris-for-claim-types">
@@ -3526,7 +3530,7 @@ from, that type.<a href="#section-7.7-4" class="pilcrow">¶</a></p>
         <h3 id="name-use-of-data-uris-for-claim-">
 <a href="#section-7.9" class="section-number selfRef">7.9. </a><a href="#name-use-of-data-uris-for-claim-" class="section-name selfRef">Use of Data URIs for Claim Types</a>
         </h3>
-<p id="section-7.9-1">The use of data URIs allows embedding of data directly within credential payloads. Implementations SHOULD treat data URIs as untrusted input at the processing and rendering layer and apply appropriate validation and handling. Failure to properly escape, sanitize or constrain their use can lead to security issues such as unintended code execution, resource exhaustion, or misuse of embedded content. Implementations SHOULD restrict the set of accepted media types, enforce reasonable size and content limits, and avoid dereferencing or interpreting data URIs in ways that could execute or render active content, consistent with their overall security model.<a href="#section-7.9-1" class="pilcrow">¶</a></p>
+<p id="section-7.9-1">The use of data URIs allows embedding of data directly within credential payloads. Implementations should treat data URIs as untrusted input at the processing and rendering layer and apply appropriate validation and handling. Failure to properly escape, sanitize or constrain their use can lead to security issues such as unintended code execution, resource exhaustion, or misuse of embedded content. Implementations should restrict the set of accepted media types, enforce reasonable size and content limits, and avoid dereferencing or interpreting data URIs in ways that could execute or render active content, consistent with their overall security model.<a href="#section-7.9-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="svg-rendering-sec">
@@ -3604,7 +3608,7 @@ If such behavior is detected, Verifiers are advised to reject SD-JWT VCs issued 
 Issuers and not to retrieve associated metadata.
 Holders are similarly advised to exercise caution with SD-JWT VCs if they contain unexpected or easily correlatable information
 in the Issuer identifier.<a href="#section-8.3-3" class="pilcrow">¶</a></p>
-<p id="section-8.3-4">Another related concern arises from the use of confirmation methods in the cnf claim that involve retrieving key material from a remote source, especially if that source is controlled by the issuer. This includes, but is not limited to, the use of the x5u parameter in JWKs (<span><a href="https://rfc-editor.org/rfc/rfc7517#section-4.6" class="relref">Section 4.6</a> of [<a href="#RFC7517" class="cite xref">RFC7517</a>]</span>), the jku parameter (<span><a href="https://rfc-editor.org/rfc/rfc7800#section-3.5" class="relref">Section 3.5</a> of [<a href="#RFC7800" class="cite xref">RFC7800</a>]</span>), and cases where a URL is used in the kid parameter (<span><a href="https://rfc-editor.org/rfc/rfc7800#section-3.4" class="relref">Section 3.4</a> of [<a href="#RFC7800" class="cite xref">RFC7800</a>]</span>). Future confirmation methods may also introduce remote retrieval mechanisms. Issuers are advised not to issue SD-JWT VCs with such cnf methods, and Verifiers and Holders are advised not to follow or resolve remote references for key material in the cnf claim. Only confirmation methods that do not require remote retrieval of key material SHOULD be supported.<a href="#section-8.3-4" class="pilcrow">¶</a></p>
+<p id="section-8.3-4">Another related concern arises from the use of confirmation methods in the cnf claim that involve retrieving key material from a remote source, especially if that source is controlled by the issuer. This includes, but is not limited to, the use of the x5u parameter in JWKs (<span><a href="https://rfc-editor.org/rfc/rfc7517#section-4.6" class="relref">Section 4.6</a> of [<a href="#RFC7517" class="cite xref">RFC7517</a>]</span>), the jku parameter (<span><a href="https://rfc-editor.org/rfc/rfc7800#section-3.5" class="relref">Section 3.5</a> of [<a href="#RFC7800" class="cite xref">RFC7800</a>]</span>), and cases where a URL is used in the kid parameter (<span><a href="https://rfc-editor.org/rfc/rfc7800#section-3.4" class="relref">Section 3.4</a> of [<a href="#RFC7800" class="cite xref">RFC7800</a>]</span>). Future confirmation methods may also introduce remote retrieval mechanisms. Issuers are advised not to issue SD-JWT VCs with such cnf methods, and Verifiers and Holders are advised not to follow or resolve remote references for key material in the cnf claim. Only confirmation methods that do not require remote retrieval of key material should be supported.<a href="#section-8.3-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="privacy-preserving-retrieval-of-type-metadata">
@@ -3619,7 +3623,7 @@ to track the usage of a credential by observing requests to the Type Metadata UR
 The same applies to the retrieval of rendering resources such as logos,
 background images, and SVG templates referenced from Type Metadata as
 described in <a href="#rendering-metadata" class="auto internal xref">Section 5.5.1</a>.<a href="#section-8.4-1" class="pilcrow">¶</a></p>
-<p id="section-8.4-2">Consumers SHOULD prefer methods for retrieving Type Metadata and the resources
+<p id="section-8.4-2">Consumers should prefer methods for retrieving Type Metadata and the resources
 it references that do not leak information about the usage of a credential to
 third parties. The caching recommendations in <a href="#robust-retrieval" class="auto internal xref">Section 7.5</a> apply and
 potentially identifying information about the Holder or Consumer should not
@@ -3984,8 +3988,8 @@ wIjogMTg4MzAwMDAwMCwgInZjdCI6ICJ1cm46ZXhhbXBsZTpldWRpOnBpZDphZW5kZ2F
 yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
 gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
 Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.P-YiKmE_wfhqPg_iNp0tcSxAHKdNSgCw
-KCUYeLhRT7NCjP50fNRg5CKUez7ezquKn6_pq1iaQaEF1zOKUIfiuA~WyIyR0xDNDJzS
+JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.0DOp4eXVl33HbmPhIaK0xjLy16p7Xp4d
+ZtZun5rp3Y1Bv1Lj1tnMHd0NsZXBTIO2_a7WIpuVCwHmv7eZTmBDSw~WyIyR0xDNDJzS
 1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLCAiQXN0cmlkIl0~WyJlbHVWNU9nM
 2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgIkhvbG1ncmVuIl0~WyI2SWo3d
 E0tYTVpVlBHYm9TNXRtdlZBIiwgImJpcnRoZGF0ZSIsICIxOTc4LTA0LTEwIl0~WyJlS
@@ -4482,8 +4486,8 @@ wIjogMTg4MzAwMDAwMCwgInZjdCI6ICJ1cm46ZXhhbXBsZTpldWRpOnBpZDphZW5kZ2F
 yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
 gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
 Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.P-YiKmE_wfhqPg_iNp0tcSxAHKdNSgCw
-KCUYeLhRT7NCjP50fNRg5CKUez7ezquKn6_pq1iaQaEF1zOKUIfiuA~WyJlSzVvNXBIZ
+JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.0DOp4eXVl33HbmPhIaK0xjLy16p7Xp4d
+ZtZun5rp3Y1Bv1Lj1tnMHd0NsZXBTIO2_a7WIpuVCwHmv7eZTmBDSw~WyJlSzVvNXBIZ
 md1cFBwbHRqMXFoQUp3IiwgImFnZV9lcXVhbF9vcl9vdmVyIiwgeyJfc2QiOiBbIjF0R
 Wl5elBSWU9Lc2Y3U3NZR01nUFpLc09UMWxRWlJ4SFhBMHI1X0J3a2siLCAiQ1ZLbmx5N
 VA5MHlKczNFd3R4UWlPdFVjemFYQ1lOQTRJY3pSYW9ock1EZyIsICJhNDQtZzJHcjhfM
@@ -4494,10 +4498,10 @@ lFXejB0TGl1Q21NZU8wS3FhekdJIl19XQ~WyJPQktsVFZsdkxnLUFkd3FZR2JQOFpBIi
 wgIjE4IiwgdHJ1ZV0~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgIm5hdGlvbmFsaX
 RpZXMiLCBbIlx1MDBjNm5kZ2FyZCJdXQ~eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImt
 iK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZCI6ICJodHRwczovL2V4YW
-1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTQ4MjU0MzUsICJzZF9oYXNoIjogIj
-NxOFBoUEUxaGFvNlprSlhRTi1mN3Z1TW0yRExFX2VDZVQ4b0JiX25BbGsifQ.VEkKkiF
-HjHlvSWPsm4cU7xPFw4wb-jFrAnk9NO4noDSqwRNcMvEz8injiaNSb4elIgMNA3PvSTd
-f8iqasn2G7Q
+1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzM3OTIsICJzZF9oYXNoIjogIl
+Y5NGhLZTJZYTZKWl8xYWJqV0hLUUUxc2VHZW1zRXdDdzhFSXNwVWhuR0UifQ.FQL__cs
+5f9k4MWMNYsXdtJlnozF5KhuH5uLzwbNo5Rt2azJ-Gt9jgJGXvtlAA7HfgRsD7d1XpzG
+reRJTp_29zQ
 
 </pre>
 </div>
@@ -4512,8 +4516,8 @@ f8iqasn2G7Q
 <pre>{
   "nonce": "1234567890",
   "aud": "https://example.com/verifier",
-  "iat": 1794825435,
-  "sd_hash": "3q8PhPE1hao6ZkJXQN-f7vuMm2DLE_eCeT8oBb_nAlk"
+  "iat": 1796073792,
+  "sd_hash": "V94hKe2Ya6JZ_1abjWHKQE1seGemsEwCw8EIspUhnGE"
 }
 
 </pre>
