@@ -698,7 +698,7 @@ with the value `https://betelgeuse.example.com/education_credential/v42`.
 {
   "vct": "https://betelgeuse.example.com/education_credential/v42",
   "vct#integrity":
-    "sha256-5qAmRHgxiSHIPqS+mLzrVKVWliOBm955Oj86pMrc5g4=",
+    "sha256-tQj2SF22hzb5+LGdjZHu4NRSwIslvDcoY6KHHOWnYlk=",
   ...
 }
 ```
@@ -715,7 +715,8 @@ retrieved from it:
   "vct":"https://betelgeuse.example.com/education_credential/v42",
   "name":"Betelgeuse Education Credential - Version 42",
   "description":"This is our education credential. Don't panic.",
-  "extends":"https://galaxy.example.com/galactic-education-credential/v2",
+  "extends":
+    "https://galaxy.example.com/galactic-education-credential/v2",
   "extends#integrity":
     "sha256-ilOUJsTultOwLfz7QUcFALaRa3BP/jelX1ds04kB9yU="
 }
@@ -724,7 +725,7 @@ Figure: Example Type Metadata Document {#example-type-metadata-document}
 
 Note: The hash of the Type Metadata document shown in the second example must be equal
 to the one in the `vct#integrity` claim in the SD-JWT VC payload,
-`5qAmRHgxiSHIPqS+mLzrVKVWliOBm955Oj86pMrc5g4=` (see (#document-integrity) for details).
+`tQj2SF22hzb5+LGdjZHu4NRSwIslvDcoY6KHHOWnYlk=` (see (#document-integrity) for details).
 
 ## Type Metadata Format {#type-metadata-format}
 
@@ -969,7 +970,9 @@ example in (#ExampleTypeMetadata).
 
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100">
-  <text x="10" y="20">Street address: {{address_street_address}}</text>
+  <text x="10" y="20">
+    Street address: {{address_street_address}}
+  </text>
 </svg>
 ```
 Figure: Example SVG Template with Placeholder {#example-svg-template}
@@ -1801,7 +1804,7 @@ The following example for Type Metadata assumes an SD-JWT VC payload structured 
 {
   "vct": "https://betelgeuse.example.com/education_credential/v42",
   "vct#integrity":
-    "sha256-dPPy/f63dtwl0FcbK8Pr9t2uCrF83zHnfInSPDdHaZc=",
+    "sha256-2fbIS6p1VK+uu3D4isghWQ0HiX2bRfaNuHSLp5u3ANs=",
   "name": "Zaphod Beeblebrox",
   "address": {
     "street_address": "42 Galaxy Way",
@@ -1844,18 +1847,19 @@ The Type Metadata for this SD-JWT VC could be defined as follows in (#example-ty
       "locale": "en-US",
       "name": "Betelgeuse Education Credential",
       "description":
-        "Education credential for all carbon-based life forms on Betelgeuse.",
+        "Education credential for all carbon-based life forms.",
       "rendering": {
         "simple": {
           "logo": {
-            "uri": "https://betelgeuse.example.com/public/education-logo.png",
+            "uri":
+              "https://betelgeuse.example.com/education-logo.png",
             "uri#integrity":
               "sha256-LmXfh+9cLlJNXN+TsMk+PmKjZ5t0WRL5ca/xGgX3c1U=",
             "alt_text": "Betelgeuse Ministry of Education logo"
           },
           "background_image": {
             "uri":
-              "https://betelgeuse.example.com/public/cred-background.png",
+              "https://betelgeuse.example.com/background.png",
             "uri#integrity":
               "sha256-5sBT7mMLylHLWrrS/qQ8aHpRAxoraWVmWX6eUVMlrrA="
           },
@@ -1865,7 +1869,7 @@ The Type Metadata for this SD-JWT VC could be defined as follows in (#example-ty
         "svg_templates": [
           {
             "uri":
-              "https://betelgeuse.example.com/public/credential-english.svg",
+              "https://betelgeuse.example.com/credential-en.svg",
             "uri#integrity":
               "sha256-I4JcBGO7UfrkOBrsV7ytNJAfGuKLQh+e+Z31mc7iAb4=",
             "properties": {
@@ -1881,19 +1885,20 @@ The Type Metadata for this SD-JWT VC could be defined as follows in (#example-ty
       "locale": "de-DE",
       "name": "Betelgeuse-Bildungsnachweis",
       "description":
-       "Ldungsnachweis für kohlenstoffbasierten Lebensformen auf Betelgeuse.",
+        "Bildungsnachweis für kohlenstoffbasierte Lebensformen.",
       "rendering": {
         "simple": {
           "logo": {
             "uri":
-              "https://betelgeuse.example.com/public/education-logo-de.png",
+              "https://betelgeuse.example.com/education-logo-de.png",
             "uri#integrity":
               "sha256-LmXfh+9cLlJNXN+TsMk+PmKjZ5t0WRL5ca/xGgX3c1U=",
-            "alt_text": "Logo des Betelgeusischen Bildungsministeriums"
+            "alt_text":
+              "Logo des Betelgeusischen Bildungsministeriums"
           },
           "background_image": {
             "uri":
-              "https://betelgeuse.example.com/public/cred-background-de.png",
+              "https://betelgeuse.example.com/background-de.png",
             "uri#integrity":
               "sha256-9c/mAd0G1WaZOkU+lJNN/dACk3L+PmjZ5t0W5caxXfh="
           },
@@ -1903,7 +1908,7 @@ The Type Metadata for this SD-JWT VC could be defined as follows in (#example-ty
         "svg_templates": [
           {
             "uri":
-              "https://betelgeuse.example.com/public/credential-german.svg",
+              "https://betelgeuse.example.com/credential-de.svg",
             "uri#integrity":
               "sha256-I4JcBGO7UfrkOBrsV7ytNJAfGuKLQh+e+Z31mc7iAb4=",
             "properties": {
@@ -2074,6 +2079,10 @@ Kristina Yasuda
 for their contributions (some of which substantial) to this draft and to the initial set of implementations.
 
 # Document History
+
+-28
+
+* Shorten lines in the Type Metadata and SVG template examples that exceeded the line length limit, fix a typo in the German description in the Type Metadata example, and update the example `vct#integrity` values accordingly
 
 -27
 
