@@ -693,9 +693,9 @@ Table of Contents
    LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
    bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
    QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.m_Cml
-   fzi2Z9JzBhUeQQAmi7M_seOTPjhi1p-Y6YizTWtt_JZ6Va-XpWuQ9OJSVaaQK4f-lcXT
-   ZZyrKEOn84Hew~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
+   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.gB5wO
+   aMdG40eq1DL3_jWpst-g-l0QC6hVDkycAwtGfcegA5ikiH3HC5o0JXo6cjhNdtKROSuz
+   t2HaS3nn6JeXA~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
    AiSm9obiJd~WyJlbHVWNU9nM2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgI
    kRvZSJd~WyI2SWo3dE0tYTVpVlBHYm9TNXRtdlZBIiwgImVtYWlsIiwgImpvaG5kb2VA
    ZXhhbXBsZS5jb20iXQ~WyJlSThaV205UW5LUHBOUGVOZW5IZGhRIiwgInBob25lX251b
@@ -731,17 +731,17 @@ Table of Contents
    LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
    bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
    QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.m_Cml
-   fzi2Z9JzBhUeQQAmi7M_seOTPjhi1p-Y6YizTWtt_JZ6Va-XpWuQ9OJSVaaQK4f-lcXT
-   ZZyrKEOn84Hew~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
+   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.gB5wO
+   aMdG40eq1DL3_jWpst-g-l0QC6hVDkycAwtGfcegA5ikiH3HC5o0JXo6cjhNdtKROSuz
+   t2HaS3nn6JeXA~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
    B0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9BIiwgImFkZHJlc3MiLCB7InN0cmV
    ldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxvY2FsaXR5IjogIkFueXRvd24iLCA
    icmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnkiOiAiVVMifV0~eyJhbGciOiAiRVM
    yNTYiLCAidHlwIjogImtiK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZC
-   I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzM3OT
-   IsICJzZF9oYXNoIjogIjNoYUJjN3cyTGFhSkpZa0FJTkJhdWdiVjZmcGVaUVhOVkRqYW
-   J2dk56NEUifQ.0TTLO8VyqBHghcQ_yxVSBPL5kxwCciFTAOEqpaIHCwRD3erIgfWItJd
-   wRswNDTP28mwR3wUVGUnl9fSL-KGJXA
+   I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzYwMD
+   YsICJzZF9oYXNoIjogIkRocHB0X2NwTndzT0FsbERwWUtHcEZTNUE4ODdOdndUb2JJS0
+   lvWmtPZkEifQ.3Wdgqim2Na6KxvrNonRhJEoBBLdB5y61Arf6SW7lZYQxcnixSOde1ce
+   2QVHi3loE9Ti-4nl-17aGWtWb4Y6UoQ
 
                    Figure 8: Presented SD-JWT+KB Example
 
@@ -787,8 +787,8 @@ Table of Contents
    5UXdMVUs0Il0sICJpc3MiOiAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pc3N1ZXIiLCAiaWF
    0IjogMTY4MzAwMDAwMCwgImV4cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9
    jcmVkZW50aWFscy5leGFtcGxlLmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9
-   hbGciOiAic2hhLTI1NiJ9.SUZayqcNdouO894OWtVGHE8Svi_DnvK11CphxM7U0FuXyd
-   gFGgdXcr2oNLLYKw_TopwAV3CLlZFNlRavu-CfkQ~WyJsa2x4RjVqTVlsR1RQVW92TU5
+   hbGciOiAic2hhLTI1NiJ9.MekEJnpYvyqeF0mO73KEqKteb3HGCHpJFBDqXqJPy7yWzg
+   veKZes4EpkGD1fyAjbQ89mTMMemIVk61R9Wwy5iw~WyJsa2x4RjVqTVlsR1RQVW92TU5
    JdkNBIiwgImlzX292ZXJfNjUiLCB0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9B
    IiwgImFkZHJlc3MiLCB7InN0cmVldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxv
    Y2FsaXR5IjogIkFueXRvd24iLCAicmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnki
@@ -1122,7 +1122,7 @@ Table of Contents
    {
      "vct": "https://betelgeuse.example.com/education_credential/v42",
      "vct#integrity":
-       "sha256-5qAmRHgxiSHIPqS+mLzrVKVWliOBm955Oj86pMrc5g4=",
+       "sha256-tQj2SF22hzb5+LGdjZHu4NRSwIslvDcoY6KHHOWnYlk=",
      ...
    }
 
@@ -1138,7 +1138,8 @@ Table of Contents
      "vct":"https://betelgeuse.example.com/education_credential/v42",
      "name":"Betelgeuse Education Credential - Version 42",
      "description":"This is our education credential. Don't panic.",
-     "extends":"https://galaxy.example.com/galactic-education-credential/v2",
+     "extends":
+       "https://galaxy.example.com/galactic-education-credential/v2",
      "extends#integrity":
        "sha256-ilOUJsTultOwLfz7QUcFALaRa3BP/jelX1ds04kB9yU="
    }
@@ -1147,7 +1148,7 @@ Table of Contents
 
    Note: The hash of the Type Metadata document shown in the second
    example must be equal to the one in the vct#integrity claim in the
-   SD-JWT VC payload, 5qAmRHgxiSHIPqS+mLzrVKVWliOBm955Oj86pMrc5g4= (see
+   SD-JWT VC payload, tQj2SF22hzb5+LGdjZHu4NRSwIslvDcoY6KHHOWnYlk= (see
    Section 6 for details).
 
 5.2.  Type Metadata Format
@@ -1424,7 +1425,9 @@ Table of Contents
    example in Appendix A.2.
 
    <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100">
-     <text x="10" y="20">Street address: {{address_street_address}}</text>
+     <text x="10" y="20">
+       Street address: {{address_street_address}}
+     </text>
    </svg>
 
               Figure 18: Example SVG Template with Placeholder
@@ -2442,8 +2445,8 @@ A.1.  Example Person Identification Data (PID) Credential
    yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
    gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
    Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.0DOp4eXVl33HbmPhIaK0xjLy16p7Xp4d
-   ZtZun5rp3Y1Bv1Lj1tnMHd0NsZXBTIO2_a7WIpuVCwHmv7eZTmBDSw~WyIyR0xDNDJzS
+   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.P7OnZmEiiE9HpoIiOjNHLf-oxpMuR0kQ
+   GvYvEjTbLc159EN8wRZQNZgmKNxpUbcrMNfms9-PVkqXTexYjdiGXw~WyIyR0xDNDJzS
    1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLCAiQXN0cmlkIl0~WyJlbHVWNU9nM
    2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgIkhvbG1ncmVuIl0~WyI2SWo3d
    E0tYTVpVlBHYm9TNXRtdlZBIiwgImJpcnRoZGF0ZSIsICIxOTc4LTA0LTEwIl0~WyJlS
@@ -2825,8 +2828,8 @@ A.1.  Example Person Identification Data (PID) Credential
    yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
    gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
    Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.0DOp4eXVl33HbmPhIaK0xjLy16p7Xp4d
-   ZtZun5rp3Y1Bv1Lj1tnMHd0NsZXBTIO2_a7WIpuVCwHmv7eZTmBDSw~WyJlSzVvNXBIZ
+   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.P7OnZmEiiE9HpoIiOjNHLf-oxpMuR0kQ
+   GvYvEjTbLc159EN8wRZQNZgmKNxpUbcrMNfms9-PVkqXTexYjdiGXw~WyJlSzVvNXBIZ
    md1cFBwbHRqMXFoQUp3IiwgImFnZV9lcXVhbF9vcl9vdmVyIiwgeyJfc2QiOiBbIjF0R
    Wl5elBSWU9Lc2Y3U3NZR01nUFpLc09UMWxRWlJ4SFhBMHI1X0J3a2siLCAiQ1ZLbmx5N
    VA5MHlKczNFd3R4UWlPdFVjemFYQ1lOQTRJY3pSYW9ock1EZyIsICJhNDQtZzJHcjhfM
@@ -2837,10 +2840,10 @@ A.1.  Example Person Identification Data (PID) Credential
    wgIjE4IiwgdHJ1ZV0~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgIm5hdGlvbmFsaX
    RpZXMiLCBbIlx1MDBjNm5kZ2FyZCJdXQ~eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImt
    iK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZCI6ICJodHRwczovL2V4YW
-   1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzM3OTIsICJzZF9oYXNoIjogIl
-   Y5NGhLZTJZYTZKWl8xYWJqV0hLUUUxc2VHZW1zRXdDdzhFSXNwVWhuR0UifQ.FQL__cs
-   5f9k4MWMNYsXdtJlnozF5KhuH5uLzwbNo5Rt2azJ-Gt9jgJGXvtlAA7HfgRsD7d1XpzG
-   reRJTp_29zQ
+   1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzYwMDYsICJzZF9oYXNoIjogIk
+   9USzQ5MkJQbTk2X294bU8xbEg1Z2o5MVdaT01tVk5PRExreURzWWxHc1UifQ.Mz3u8zV
+   yAigfqPVbSl34hD0H5tYAexMkM9Ksg2KDxSPa4Z1iS4N4lGPRART4pAaHDKZJbh_k36D
+   hf0BaepD8ww
 
                        Figure 26: Presented SD-JWT+KB
 
@@ -2849,8 +2852,8 @@ A.1.  Example Person Identification Data (PID) Credential
    {
      "nonce": "1234567890",
      "aud": "https://example.com/verifier",
-     "iat": 1796073792,
-     "sd_hash": "V94hKe2Ya6JZ_1abjWHKQE1seGemsEwCw8EIspUhnGE"
+     "iat": 1796076006,
+     "sd_hash": "OTK492BPm96_oxmO1lH5gj91WZOMmVNODLkyDsYlGsU"
    }
 
                      Figure 27: Key Binding JWT Payload
@@ -2889,7 +2892,7 @@ A.2.  Example Type Metadata
    {
      "vct": "https://betelgeuse.example.com/education_credential/v42",
      "vct#integrity":
-       "sha256-dPPy/f63dtwl0FcbK8Pr9t2uCrF83zHnfInSPDdHaZc=",
+       "sha256-2fbIS6p1VK+uu3D4isghWQ0HiX2bRfaNuHSLp5u3ANs=",
      "name": "Zaphod Beeblebrox",
      "address": {
        "street_address": "42 Galaxy Way",
@@ -2932,18 +2935,19 @@ A.2.  Example Type Metadata
          "locale": "en-US",
          "name": "Betelgeuse Education Credential",
          "description":
-           "Education credential for all carbon-based life forms on Betelgeuse.",
+           "Education credential for all carbon-based life forms.",
          "rendering": {
            "simple": {
              "logo": {
-               "uri": "https://betelgeuse.example.com/public/education-logo.png",
+               "uri":
+                 "https://betelgeuse.example.com/education-logo.png",
                "uri#integrity":
                  "sha256-LmXfh+9cLlJNXN+TsMk+PmKjZ5t0WRL5ca/xGgX3c1U=",
                "alt_text": "Betelgeuse Ministry of Education logo"
              },
              "background_image": {
                "uri":
-                 "https://betelgeuse.example.com/public/cred-background.png",
+                 "https://betelgeuse.example.com/background.png",
                "uri#integrity":
                  "sha256-5sBT7mMLylHLWrrS/qQ8aHpRAxoraWVmWX6eUVMlrrA="
              },
@@ -2953,7 +2957,7 @@ A.2.  Example Type Metadata
            "svg_templates": [
              {
                "uri":
-                 "https://betelgeuse.example.com/public/credential-english.svg",
+                 "https://betelgeuse.example.com/credential-en.svg",
                "uri#integrity":
                  "sha256-I4JcBGO7UfrkOBrsV7ytNJAfGuKLQh+e+Z31mc7iAb4=",
                "properties": {
@@ -2969,19 +2973,20 @@ A.2.  Example Type Metadata
          "locale": "de-DE",
          "name": "Betelgeuse-Bildungsnachweis",
          "description":
-          "Ldungsnachweis für kohlenstoffbasierten Lebensformen auf Betelgeuse.",
+           "Bildungsnachweis für kohlenstoffbasierte Lebensformen.",
          "rendering": {
            "simple": {
              "logo": {
                "uri":
-                 "https://betelgeuse.example.com/public/education-logo-de.png",
+                 "https://betelgeuse.example.com/education-logo-de.png",
                "uri#integrity":
                  "sha256-LmXfh+9cLlJNXN+TsMk+PmKjZ5t0WRL5ca/xGgX3c1U=",
-               "alt_text": "Logo des Betelgeusischen Bildungsministeriums"
+               "alt_text":
+                 "Logo des Betelgeusischen Bildungsministeriums"
              },
              "background_image": {
                "uri":
-                 "https://betelgeuse.example.com/public/cred-background-de.png",
+                 "https://betelgeuse.example.com/background-de.png",
                "uri#integrity":
                  "sha256-9c/mAd0G1WaZOkU+lJNN/dACk3L+PmjZ5t0W5caxXfh="
              },
@@ -2991,7 +2996,7 @@ A.2.  Example Type Metadata
            "svg_templates": [
              {
                "uri":
-                 "https://betelgeuse.example.com/public/credential-german.svg",
+                 "https://betelgeuse.example.com/credential-de.svg",
                "uri#integrity":
                  "sha256-I4JcBGO7UfrkOBrsV7ytNJAfGuKLQh+e+Z31mc7iAb4=",
                "properties": {
@@ -3142,6 +3147,13 @@ Appendix B.  Acknowledgements
    the initial set of implementations.
 
 Appendix C.  Document History
+
+   -28
+
+   *  Shorten lines in the Type Metadata and SVG template examples that
+      exceeded the line length limit, fix a typo in the German
+      description in the Type Metadata example, and update the example
+      vct#integrity values accordingly
 
    -27
 
