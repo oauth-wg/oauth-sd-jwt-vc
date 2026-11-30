@@ -371,6 +371,8 @@ exist between `sub` and `cnf` claims.
 The second paragraph of [@!RFC7800, section 3] requires that a JWT containing a `cnf` claim also contain either the `sub` or `iss` claim.
 This specification explicitly overrides that requirement and updates [@!RFC7800] to nullify that requirement, as there are valid and
 legitimate uses of key-bound SD-JWT VCs, SD-JWTs, and JWTs without either of those claims.
+The issuer of a JWT might be conveyed by other means, such as the subject of the end-entity certificate in a `x5c` header parameter, or might be implied by the context of the protocol in which the JWT is used, for example, a JWT-based OAuth access token issued for use at a resource server that only accepts access tokens issued by a single authorization server.
+A JWT's principal can be conveyed by claims other than `sub`, for instance, the examples in (#type-claim) and (#vc-sd-jwt-example) show usage of claims such as `given_name`, `family_name`, `birthdate`, `email`, and `phone_number`.
 
 #### Public and Private JWT claims
 
@@ -2070,6 +2072,11 @@ Kristina Yasuda
 for their contributions (some of which substantial) to this draft and to the initial set of implementations.
 
 # Document History
+
+-28
+
+* more in Confirmation Claim Independence about the RFC7800 update
+* more bcp 14 key word usage improvements
 
 -27
 
