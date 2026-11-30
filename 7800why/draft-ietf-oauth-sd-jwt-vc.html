@@ -1795,7 +1795,7 @@ exist between <code>sub</code> and <code>cnf</code> claims.<a href="#section-2.2
 <p id="section-2.2.2.3.1-1">The second paragraph of <span><a href="https://rfc-editor.org/rfc/rfc7800#section-3" class="relref">Section 3</a> of [<a href="#RFC7800" class="cite xref">RFC7800</a>]</span> requires that a JWT containing a <code>cnf</code> claim also contain either the <code>sub</code> or <code>iss</code> claim.
 This specification explicitly overrides that requirement and updates <span>[<a href="#RFC7800" class="cite xref">RFC7800</a>]</span> to nullify that requirement, as there are valid and
 legitimate uses of key-bound SD-JWT VCs, SD-JWTs, and JWTs without either of those claims.
-The issuer of a JWT might be conveyed by other means, such as the subject of the end-entity certificate in a <code>x5c</code> header parameter, or might be implied by the context of the protocol in which the JWT is used, for example, a JWT-based OAuth access token issued for use at a resource server that only accepts access tokens issued by a single authorization server.
+The issuer of a JWT might be conveyed by other means, such as the subject of the end-entity certificate in an <code>x5c</code> header parameter, or might be implied by the context of the protocol in which the JWT is used, for example, a JWT-based OAuth access token issued for use at a resource server that only accepts access tokens issued by a single authorization server.
 A JWT's principal can be conveyed by claims other than <code>sub</code>, for instance, the examples in <a href="#type-claim" class="auto internal xref">Section 2.2.2.1</a> and <a href="#vc-sd-jwt-example" class="auto internal xref">Section 2.3</a> show usage of claims such as <code>given_name</code>, <code>family_name</code>, <code>birthdate</code>, <code>email</code>, and <code>phone_number</code>.<a href="#section-2.2.2.3.1-1" class="pilcrow">¶</a></p>
 </section>
 </div>
@@ -2038,9 +2038,9 @@ cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9jcmVkZW50aWFscy5leGFtcGxl
 LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
 bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
 QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.ieUT4
-kA9nsmvyXvlZ9JNNDy3D6tqW4xxW14OFat3nJA8wlbz0itxK2fWL4ZJ7SEslZaffUQcS
-kxTqMCMgYwtvg~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
+eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.zngmf
+GfJuWnd1VTa4StQoXi8CLyDuDHGchjXYx90GCFtzowZGsRH4Nb8VlB_dBn8uz7NcKsvE
+f7T37sV8_Mnbg~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
 AiSm9obiJd~WyJlbHVWNU9nM2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgI
 kRvZSJd~WyI2SWo3dE0tYTVpVlBHYm9TNXRtdlZBIiwgImVtYWlsIiwgImpvaG5kb2VA
 ZXhhbXBsZS5jb20iXQ~WyJlSThaV205UW5LUHBOUGVOZW5IZGhRIiwgInBob25lX251b
@@ -2086,17 +2086,17 @@ cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9jcmVkZW50aWFscy5leGFtcGxl
 LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
 bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
 QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.ieUT4
-kA9nsmvyXvlZ9JNNDy3D6tqW4xxW14OFat3nJA8wlbz0itxK2fWL4ZJ7SEslZaffUQcS
-kxTqMCMgYwtvg~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
+eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.zngmf
+GfJuWnd1VTa4StQoXi8CLyDuDHGchjXYx90GCFtzowZGsRH4Nb8VlB_dBn8uz7NcKsvE
+f7T37sV8_Mnbg~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
 B0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9BIiwgImFkZHJlc3MiLCB7InN0cmV
 ldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxvY2FsaXR5IjogIkFueXRvd24iLCA
 icmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnkiOiAiVVMifV0~eyJhbGciOiAiRVM
 yNTYiLCAidHlwIjogImtiK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZC
-I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzY2MD
-MsICJzZF9oYXNoIjogIld1SmU1Y0Q5aFVuSlgtNFNjT25odmIxcTVzOXVKVEtxM3Y5Rm
-FWWXRpblkifQ.M5TpBdLnIE2CPURATy4GZChAuJOFkXBK9NjRvlDqTpAQow9AANMDcya
-8EZUp4XNXN_PTb81aj3FLJe-kCcR6TA
+I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzk0Nz
+YsICJzZF9oYXNoIjogIi1vS2hYaXc2b3RjVExHWUVEUkh5WDV3T2h6Q2xFaC1paldUU0
+QtTEFMd2cifQ.rQrjZzO0EUtPAKSHp6Bvs9W4zCapnQAghXfxFgy4GFbDoZoTpqXtL2E
+WLrn-c13-3I-jzdKGFWoBKe-affvP3Q
 
 </pre>
 </div>
@@ -2153,8 +2153,8 @@ laVVRd1k5UXF4SSIsICJqc3U5eVZ1bHdRUWxoRmxNXzNKbHpNYVNGemdsaFFHMERwZmF
 5UXdMVUs0Il0sICJpc3MiOiAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pc3N1ZXIiLCAiaWF
 0IjogMTY4MzAwMDAwMCwgImV4cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9
 jcmVkZW50aWFscy5leGFtcGxlLmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9
-hbGciOiAic2hhLTI1NiJ9._dE9PPW6fRbx9ZgvD3D7MB0owjZRyrl5mZLjPWWGYt2Nrb
--de5lw8RwONZX-2UiEgWRCYV0sdjyYqTJxajj3zw~WyJsa2x4RjVqTVlsR1RQVW92TU5
+hbGciOiAic2hhLTI1NiJ9.62sW37SAXpNHdGy4fyDm6cwCmtYokuWBZNe_-tiGRUopwa
+glHm2jhlEsv3aD3Vd5i3_oR4q6Ku2UorvX0Gim3w~WyJsa2x4RjVqTVlsR1RQVW92TU5
 JdkNBIiwgImlzX292ZXJfNjUiLCB0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9B
 IiwgImFkZHJlc3MiLCB7InN0cmVldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxv
 Y2FsaXR5IjogIkFueXRvd24iLCAicmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnki
@@ -3986,8 +3986,8 @@ wIjogMTg4MzAwMDAwMCwgInZjdCI6ICJ1cm46ZXhhbXBsZTpldWRpOnBpZDphZW5kZ2F
 yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
 gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
 Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.nU8qljvvh9d-VPC2oI6uf45sBPSPM-u5
-pm26tvzxfGoj6Nbb_F8JjlUzU3RN6EMvnKBYvl4gpeRc3_50DuAC0Q~WyIyR0xDNDJzS
+JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.nSiZ_e3hqidmDeL2iMNSMZN4toFi2xqB
+bnUsviLPk7RkeGMyh05Ls917fTZO16fnzQlBVGgqmPzwvrF068VO2A~WyIyR0xDNDJzS
 1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLCAiQXN0cmlkIl0~WyJlbHVWNU9nM
 2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgIkhvbG1ncmVuIl0~WyI2SWo3d
 E0tYTVpVlBHYm9TNXRtdlZBIiwgImJpcnRoZGF0ZSIsICIxOTc4LTA0LTEwIl0~WyJlS
@@ -4484,8 +4484,8 @@ wIjogMTg4MzAwMDAwMCwgInZjdCI6ICJ1cm46ZXhhbXBsZTpldWRpOnBpZDphZW5kZ2F
 yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
 gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
 Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.nU8qljvvh9d-VPC2oI6uf45sBPSPM-u5
-pm26tvzxfGoj6Nbb_F8JjlUzU3RN6EMvnKBYvl4gpeRc3_50DuAC0Q~WyJlSzVvNXBIZ
+JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.nSiZ_e3hqidmDeL2iMNSMZN4toFi2xqB
+bnUsviLPk7RkeGMyh05Ls917fTZO16fnzQlBVGgqmPzwvrF068VO2A~WyJlSzVvNXBIZ
 md1cFBwbHRqMXFoQUp3IiwgImFnZV9lcXVhbF9vcl9vdmVyIiwgeyJfc2QiOiBbIjF0R
 Wl5elBSWU9Lc2Y3U3NZR01nUFpLc09UMWxRWlJ4SFhBMHI1X0J3a2siLCAiQ1ZLbmx5N
 VA5MHlKczNFd3R4UWlPdFVjemFYQ1lOQTRJY3pSYW9ock1EZyIsICJhNDQtZzJHcjhfM
@@ -4496,10 +4496,10 @@ lFXejB0TGl1Q21NZU8wS3FhekdJIl19XQ~WyJPQktsVFZsdkxnLUFkd3FZR2JQOFpBIi
 wgIjE4IiwgdHJ1ZV0~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgIm5hdGlvbmFsaX
 RpZXMiLCBbIlx1MDBjNm5kZ2FyZCJdXQ~eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImt
 iK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZCI6ICJodHRwczovL2V4YW
-1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzY2MDMsICJzZF9oYXNoIjogIn
-F2U1lhV21uMFlTdG1sMmZIbGJtMG1EUzJWN1lxM01vMGt0UkcweVUyVmMifQ.dcWFdmx
-J4UrHqjny6B_D8WPZ4V6kvKh5hA5Au0tIyMEUMXVEzw0oECIP143Z1uGVplAqT9t64cL
-PmSQ-WEc1RA
+1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzk0NzYsICJzZF9oYXNoIjogIj
+AxWlVpMXdBVjhqXzhBV01TVnFnUmNSM1ZuLUFDMDRlVDNLMGRZdDEzREkifQ.cJINOQN
+AHHm-OjAAYbZGbqSDSoPPOIzQzloDCTd33ymcvi8hKnTRs7PAMRKMOnfr_ZlDQVo6dcO
+OnGxc-MgB4A
 
 </pre>
 </div>
@@ -4514,8 +4514,8 @@ PmSQ-WEc1RA
 <pre>{
   "nonce": "1234567890",
   "aud": "https://example.com/verifier",
-  "iat": 1796076603,
-  "sd_hash": "qvSYaWmn0YStml2fHlbm0mDS2V7Yq3Mo0ktRG0yU2Vc"
+  "iat": 1796079476,
+  "sd_hash": "01ZUi1wAV8j_8AWMSVqgRcR3Vn-AC04eT3K0dYt13DI"
 }
 
 </pre>
