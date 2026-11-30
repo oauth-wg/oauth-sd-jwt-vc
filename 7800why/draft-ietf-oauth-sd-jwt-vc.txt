@@ -416,7 +416,11 @@ Table of Contents
 
    When the type in vct is derived from, extends, or is otherwise meant
    to be accepted as one or more general types, the Issuer SHOULD list
-   those types in aka_vcts.
+   those types in aka_vcts.  An Issuer can omit such a type if the SD-
+   JWT VC is not meant to be accepted as that type, for example when the
+   type in vct extends another type only to inherit its Type Metadata.
+   Holders and Verifiers requesting or expecting an omitted type do not
+   treat the SD-JWT VC as being of that type.
 
    The content in Figure 4 shows an excerpt of an Unsecured Payload
    using the aka_vcts claim to express this example.
@@ -697,9 +701,9 @@ Table of Contents
    LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
    bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
    QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.zngmf
-   GfJuWnd1VTa4StQoXi8CLyDuDHGchjXYx90GCFtzowZGsRH4Nb8VlB_dBn8uz7NcKsvE
-   f7T37sV8_Mnbg~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
+   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.8ke7P
+   cSModqPeHEzn2gaH5Cxab0SgPj5sXG-k2LOCkwI-t-rVvXFey4Si0fpk0WNmE_RaQmw_
+   4iaIDjqTP3tnA~WyIyR0xDNDJzS1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLC
    AiSm9obiJd~WyJlbHVWNU9nM2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgI
    kRvZSJd~WyI2SWo3dE0tYTVpVlBHYm9TNXRtdlZBIiwgImVtYWlsIiwgImpvaG5kb2VA
    ZXhhbXBsZS5jb20iXQ~WyJlSThaV205UW5LUHBOUGVOZW5IZGhRIiwgInBob25lX251b
@@ -735,17 +739,17 @@ Table of Contents
    LmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJj
    bmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRD
    QUVSMTladnUzT0hGNGo0VzR2ZlNWb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJa
-   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.zngmf
-   GfJuWnd1VTa4StQoXi8CLyDuDHGchjXYx90GCFtzowZGsRH4Nb8VlB_dBn8uz7NcKsvE
-   f7T37sV8_Mnbg~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
+   eGppV1diWk1RR0hWV0tWUTRoYlNJaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.8ke7P
+   cSModqPeHEzn2gaH5Cxab0SgPj5sXG-k2LOCkwI-t-rVvXFey4Si0fpk0WNmE_RaQmw_
+   4iaIDjqTP3tnA~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgImlzX292ZXJfNjUiLC
    B0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9BIiwgImFkZHJlc3MiLCB7InN0cmV
    ldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxvY2FsaXR5IjogIkFueXRvd24iLCA
    icmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnkiOiAiVVMifV0~eyJhbGciOiAiRVM
    yNTYiLCAidHlwIjogImtiK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZC
-   I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzk0Nz
-   YsICJzZF9oYXNoIjogIi1vS2hYaXc2b3RjVExHWUVEUkh5WDV3T2h6Q2xFaC1paldUU0
-   QtTEFMd2cifQ.rQrjZzO0EUtPAKSHp6Bvs9W4zCapnQAghXfxFgy4GFbDoZoTpqXtL2E
-   WLrn-c13-3I-jzdKGFWoBKe-affvP3Q
+   I6ICJodHRwczovL2V4YW1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzk1MD
+   UsICJzZF9oYXNoIjogInVmVmVHU3Z1OFBwRTNxZTE2MllTeHJsUzJhLTFYX00tWjVXST
+   BtcVZqMUUifQ.SEuO69g93UYZJs8vc8v8fOW3QoTtcTaoj_W4vLG9OkIIE2amR3HWdWg
+   8xeIu-vMng40AwvMfh6jzb5WlKcN5Dg
 
                    Figure 8: Presented SD-JWT+KB Example
 
@@ -791,8 +795,8 @@ Table of Contents
    5UXdMVUs0Il0sICJpc3MiOiAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pc3N1ZXIiLCAiaWF
    0IjogMTY4MzAwMDAwMCwgImV4cCI6IDE4ODMwMDAwMDAsICJ2Y3QiOiAiaHR0cHM6Ly9
    jcmVkZW50aWFscy5leGFtcGxlLmNvbS9pZGVudGl0eV9jcmVkZW50aWFsIiwgIl9zZF9
-   hbGciOiAic2hhLTI1NiJ9.62sW37SAXpNHdGy4fyDm6cwCmtYokuWBZNe_-tiGRUopwa
-   glHm2jhlEsv3aD3Vd5i3_oR4q6Ku2UorvX0Gim3w~WyJsa2x4RjVqTVlsR1RQVW92TU5
+   hbGciOiAic2hhLTI1NiJ9.E4MYPU6S7x5tNH_7Z1GzTFB8l4rNLqWNweBR3tsYwuT8OS
+   CvU3iwYw7vMRz_yZ_wqYgc1cK24AteCIwEjdUBAg~WyJsa2x4RjVqTVlsR1RQVW92TU5
    JdkNBIiwgImlzX292ZXJfNjUiLCB0cnVlXQ~WyJRZ19PNjR6cUF4ZTQxMmExMDhpcm9B
    IiwgImFkZHJlc3MiLCB7InN0cmVldF9hZGRyZXNzIjogIjEyMyBNYWluIFN0IiwgImxv
    Y2FsaXR5IjogIkFueXRvd24iLCAicmVnaW9uIjogIkFueXN0YXRlIiwgImNvdW50cnki
@@ -887,7 +891,7 @@ Table of Contents
       authenticated by this mechanism (see below); a recipient MAY
       reject an SD-JWT VC whose iss value is not bound to the end-entity
       certificate according to its policy, and Issuers using this
-      mechanism SHOULD NOT include an iss claim without such a binding.
+      mechanism should not include an iss claim without such a binding.
 
    An SD-JWT VC can carry the inputs for more than one mechanism, for
    example both an HTTPS iss value and an x5c header parameter.  The
@@ -952,7 +956,7 @@ Table of Contents
    Unless a document can be cached indefinitely based on integrity
    metadata as described in Section 5.3.4, the freshness and reuse of
    retrieved documents and resources is governed by the HTTP caching
-   model [RFC9111].  Issuers and Publishers SHOULD include an explicit
+   model [RFC9111].  Issuers and Publishers should include an explicit
    freshness lifetime (e.g., a Cache-Control: max-age response
    directive) in their responses.
 
@@ -1126,7 +1130,7 @@ Table of Contents
    {
      "vct": "https://betelgeuse.example.com/education_credential/v42",
      "vct#integrity":
-       "sha256-5qAmRHgxiSHIPqS+mLzrVKVWliOBm955Oj86pMrc5g4=",
+       "sha256-tQj2SF22hzb5+LGdjZHu4NRSwIslvDcoY6KHHOWnYlk=",
      ...
    }
 
@@ -1142,7 +1146,8 @@ Table of Contents
      "vct":"https://betelgeuse.example.com/education_credential/v42",
      "name":"Betelgeuse Education Credential - Version 42",
      "description":"This is our education credential. Don't panic.",
-     "extends":"https://galaxy.example.com/galactic-education-credential/v2",
+     "extends":
+       "https://galaxy.example.com/galactic-education-credential/v2",
      "extends#integrity":
        "sha256-ilOUJsTultOwLfz7QUcFALaRa3BP/jelX1ds04kB9yU="
    }
@@ -1151,7 +1156,7 @@ Table of Contents
 
    Note: The hash of the Type Metadata document shown in the second
    example must be equal to the one in the vct#integrity claim in the
-   SD-JWT VC payload, 5qAmRHgxiSHIPqS+mLzrVKVWliOBm955Oj86pMrc5g4= (see
+   SD-JWT VC payload, tQj2SF22hzb5+LGdjZHu4NRSwIslvDcoY6KHHOWnYlk= (see
    Section 6 for details).
 
 5.2.  Type Metadata Format
@@ -1234,7 +1239,7 @@ Table of Contents
    caching directives (such as no-store) in the HTTP response.
    Otherwise, the Consumer MUST determine how long the Type Metadata can
    be cached and reused according to the HTTP caching model defined in
-   [RFC9111].  Publishers SHOULD therefore include an explicit freshness
+   [RFC9111].  Publishers should therefore include an explicit freshness
    lifetime (e.g., a Cache-Control: max-age response directive) in Type
    Metadata responses, as described in Section 3.
 
@@ -1405,7 +1410,7 @@ Table of Contents
    A consuming application MUST ensure that all special characters in
    the claim values are properly escaped before inserting them into the
    SVG template.  If invalid XML characters are present in the claim
-   values, the consuming application SHOULD reject and not render the
+   values, the consuming application should reject and not render the
    SVG template.  At least the following characters MUST be escaped:
 
    *  & as &amp;
@@ -1415,12 +1420,12 @@ Table of Contents
    *  ' as &apos;
 
    If the svg_id is not present in the claim metadata, the consuming
-   application SHOULD reject and not render the SVG template.  If the
+   application should reject and not render the SVG template.  If the
    svg_id is present in the claim metadata, but the claim is not present
    in the credential, the placeholder MUST be replaced with an empty
    string or a string appropriate to indicate that the value is absent.
    If the path of the claim metadata object selects more than one value,
-   the consuming application SHOULD reject and not render the SVG
+   the consuming application should reject and not render the SVG
    template.
 
    The example in Figure 18 shows a minimal SVG with one placeholder
@@ -1428,7 +1433,9 @@ Table of Contents
    example in Appendix A.2.
 
    <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100">
-     <text x="10" y="20">Street address: {{address_street_address}}</text>
+     <text x="10" y="20">
+       Street address: {{address_street_address}}
+     </text>
    </svg>
 
               Figure 18: Example SVG Template with Placeholder
@@ -1891,9 +1898,9 @@ Table of Contents
    other clients that do not implement this specification.  To limit the
    risk of these documents and resources being misinterpreted or used as
    active content in such contexts (see Section 4.13 of [RFC9205]),
-   Issuers and Publishers SHOULD include an X-Content-Type-Options:
+   Issuers and Publishers should include an X-Content-Type-Options:
    nosniff response header field to prevent clients from interpreting a
-   response as a different media type than declared, and SHOULD include
+   response as a different media type than declared, and should include
    a restrictive Content-Security-Policy response header field (e.g.,
    default-src 'none') so that content such as SVG templates is not
    granted access to active content capabilities when opened directly in
@@ -1942,8 +1949,8 @@ Table of Contents
    due to offline usage of credentials, temporary server outages, or
    denial-of-service attacks on the metadata server.
 
-   Consumers SHOULD therefore implement a local cache as described in
-   Section 5.3.4 if possible.  Such a cache MAY be populated with
+   Consumers should therefore implement a local cache as described in
+   Section 5.3.4 if possible.  Such a cache can be populated with
    metadata before the credential is used.
 
    These measures allow the Consumers to continue to function even if
@@ -2015,24 +2022,24 @@ Table of Contents
    accurate or meaningful unless the Publisher is recognized as
    authoritative for the type in question.
 
-   Ecosystems SHOULD define governance or accreditation mechanisms that
+   Ecosystems should define governance or accreditation mechanisms that
    specify which Publishers are authorized to provide Type Metadata for
    specific verifiable digital credential types and under what
    conditions such metadata can be relied upon.
 
-   Consumers SHOULD treat with reduced trust any Type Metadata if the
+   Consumers should treat with reduced trust any Type Metadata if the
    Publisher is not accredited or otherwise trusted within the
    applicable ecosystem.
 
 7.9.  Use of Data URIs for Claim Types
 
    The use of data URIs allows embedding of data directly within
-   credential payloads.  Implementations SHOULD treat data URIs as
+   credential payloads.  Implementations should treat data URIs as
    untrusted input at the processing and rendering layer and apply
    appropriate validation and handling.  Failure to properly escape,
    sanitize or constrain their use can lead to security issues such as
    unintended code execution, resource exhaustion, or misuse of embedded
-   content.  Implementations SHOULD restrict the set of accepted media
+   content.  Implementations should restrict the set of accepted media
    types, enforce reasonable size and content limits, and avoid
    dereferencing or interpreting data URIs in ways that could execute or
    render active content, consistent with their overall security model.
@@ -2119,7 +2126,7 @@ Table of Contents
    issue SD-JWT VCs with such cnf methods, and Verifiers and Holders are
    advised not to follow or resolve remote references for key material
    in the cnf claim.  Only confirmation methods that do not require
-   remote retrieval of key material SHOULD be supported.
+   remote retrieval of key material should be supported.
 
 8.4.  Privacy-Preserving Retrieval of Type Metadata
 
@@ -2132,7 +2139,7 @@ Table of Contents
    and SVG templates referenced from Type Metadata as described in
    Section 5.5.1.
 
-   Consumers SHOULD prefer methods for retrieving Type Metadata and the
+   Consumers should prefer methods for retrieving Type Metadata and the
    resources it references that do not leak information about the usage
    of a credential to third parties.  The caching recommendations in
    Section 7.5 apply and potentially identifying information about the
@@ -2446,8 +2453,8 @@ A.1.  Example Person Identification Data (PID) Credential
    yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
    gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
    Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.nSiZ_e3hqidmDeL2iMNSMZN4toFi2xqB
-   bnUsviLPk7RkeGMyh05Ls917fTZO16fnzQlBVGgqmPzwvrF068VO2A~WyIyR0xDNDJzS
+   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.Wyq-by2tv_96rXpfRfTX1k9SfotjSIkg
+   jlPoASwyhw48EMbRrGroxJ11XYXGdc0wh-4iUNWijPz6HLqWwQ7TVA~WyIyR0xDNDJzS
    1F2ZUNmR2ZyeU5STjl3IiwgImdpdmVuX25hbWUiLCAiQXN0cmlkIl0~WyJlbHVWNU9nM
    2dTTklJOEVZbnN4QV9BIiwgImZhbWlseV9uYW1lIiwgIkhvbG1ncmVuIl0~WyI2SWo3d
    E0tYTVpVlBHYm9TNXRtdlZBIiwgImJpcnRoZGF0ZSIsICIxOTc4LTA0LTEwIl0~WyJlS
@@ -2829,8 +2836,8 @@ A.1.  Example Person Identification Data (PID) Credential
    yZDoxIiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5Ijo
    gIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIlRDQUVSMTladnUzT0hGNGo0VzR2ZlN
    Wb0hJUDFJTGlsRGxzN3ZDZUdlbWMiLCAieSI6ICJaeGppV1diWk1RR0hWV0tWUTRoYlN
-   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.nSiZ_e3hqidmDeL2iMNSMZN4toFi2xqB
-   bnUsviLPk7RkeGMyh05Ls917fTZO16fnzQlBVGgqmPzwvrF068VO2A~WyJlSzVvNXBIZ
+   JaXJzVmZ1ZWNDRTZ0NGpUOUYySFpRIn19fQ.Wyq-by2tv_96rXpfRfTX1k9SfotjSIkg
+   jlPoASwyhw48EMbRrGroxJ11XYXGdc0wh-4iUNWijPz6HLqWwQ7TVA~WyJlSzVvNXBIZ
    md1cFBwbHRqMXFoQUp3IiwgImFnZV9lcXVhbF9vcl9vdmVyIiwgeyJfc2QiOiBbIjF0R
    Wl5elBSWU9Lc2Y3U3NZR01nUFpLc09UMWxRWlJ4SFhBMHI1X0J3a2siLCAiQ1ZLbmx5N
    VA5MHlKczNFd3R4UWlPdFVjemFYQ1lOQTRJY3pSYW9ock1EZyIsICJhNDQtZzJHcjhfM
@@ -2841,10 +2848,10 @@ A.1.  Example Person Identification Data (PID) Credential
    wgIjE4IiwgdHJ1ZV0~WyJsa2x4RjVqTVlsR1RQVW92TU5JdkNBIiwgIm5hdGlvbmFsaX
    RpZXMiLCBbIlx1MDBjNm5kZ2FyZCJdXQ~eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImt
    iK2p3dCJ9.eyJub25jZSI6ICIxMjM0NTY3ODkwIiwgImF1ZCI6ICJodHRwczovL2V4YW
-   1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzk0NzYsICJzZF9oYXNoIjogIj
-   AxWlVpMXdBVjhqXzhBV01TVnFnUmNSM1ZuLUFDMDRlVDNLMGRZdDEzREkifQ.cJINOQN
-   AHHm-OjAAYbZGbqSDSoPPOIzQzloDCTd33ymcvi8hKnTRs7PAMRKMOnfr_ZlDQVo6dcO
-   OnGxc-MgB4A
+   1wbGUuY29tL3ZlcmlmaWVyIiwgImlhdCI6IDE3OTYwNzk1MDUsICJzZF9oYXNoIjogIk
+   dLUUZnOXk1X2N3azBCaVNRb2JRaUJaaEZLMENKR3VBcHpqb3NWdzRJTUUifQ.gZMc8KF
+   vCQBuZb3wyrZ5PoSIlyfohu5q_dkqsSjVQrcnFHJQQ8K4rEfGfcshmcTYMi1vd14wnIh
+   lPZvPTg611A
 
                        Figure 26: Presented SD-JWT+KB
 
@@ -2853,8 +2860,8 @@ A.1.  Example Person Identification Data (PID) Credential
    {
      "nonce": "1234567890",
      "aud": "https://example.com/verifier",
-     "iat": 1796079476,
-     "sd_hash": "01ZUi1wAV8j_8AWMSVqgRcR3Vn-AC04eT3K0dYt13DI"
+     "iat": 1796079505,
+     "sd_hash": "GKQFg9y5_cwk0BiSQobQiBZhFK0CJGuApzjosVw4IME"
    }
 
                      Figure 27: Key Binding JWT Payload
@@ -2893,7 +2900,7 @@ A.2.  Example Type Metadata
    {
      "vct": "https://betelgeuse.example.com/education_credential/v42",
      "vct#integrity":
-       "sha256-dPPy/f63dtwl0FcbK8Pr9t2uCrF83zHnfInSPDdHaZc=",
+       "sha256-2fbIS6p1VK+uu3D4isghWQ0HiX2bRfaNuHSLp5u3ANs=",
      "name": "Zaphod Beeblebrox",
      "address": {
        "street_address": "42 Galaxy Way",
@@ -2936,18 +2943,19 @@ A.2.  Example Type Metadata
          "locale": "en-US",
          "name": "Betelgeuse Education Credential",
          "description":
-           "Education credential for all carbon-based life forms on Betelgeuse.",
+           "Education credential for all carbon-based life forms.",
          "rendering": {
            "simple": {
              "logo": {
-               "uri": "https://betelgeuse.example.com/public/education-logo.png",
+               "uri":
+                 "https://betelgeuse.example.com/education-logo.png",
                "uri#integrity":
                  "sha256-LmXfh+9cLlJNXN+TsMk+PmKjZ5t0WRL5ca/xGgX3c1U=",
                "alt_text": "Betelgeuse Ministry of Education logo"
              },
              "background_image": {
                "uri":
-                 "https://betelgeuse.example.com/public/cred-background.png",
+                 "https://betelgeuse.example.com/background.png",
                "uri#integrity":
                  "sha256-5sBT7mMLylHLWrrS/qQ8aHpRAxoraWVmWX6eUVMlrrA="
              },
@@ -2957,7 +2965,7 @@ A.2.  Example Type Metadata
            "svg_templates": [
              {
                "uri":
-                 "https://betelgeuse.example.com/public/credential-english.svg",
+                 "https://betelgeuse.example.com/credential-en.svg",
                "uri#integrity":
                  "sha256-I4JcBGO7UfrkOBrsV7ytNJAfGuKLQh+e+Z31mc7iAb4=",
                "properties": {
@@ -2973,19 +2981,20 @@ A.2.  Example Type Metadata
          "locale": "de-DE",
          "name": "Betelgeuse-Bildungsnachweis",
          "description":
-          "Ldungsnachweis für kohlenstoffbasierten Lebensformen auf Betelgeuse.",
+           "Bildungsnachweis für kohlenstoffbasierte Lebensformen.",
          "rendering": {
            "simple": {
              "logo": {
                "uri":
-                 "https://betelgeuse.example.com/public/education-logo-de.png",
+                 "https://betelgeuse.example.com/education-logo-de.png",
                "uri#integrity":
                  "sha256-LmXfh+9cLlJNXN+TsMk+PmKjZ5t0WRL5ca/xGgX3c1U=",
-               "alt_text": "Logo des Betelgeusischen Bildungsministeriums"
+               "alt_text":
+                 "Logo des Betelgeusischen Bildungsministeriums"
              },
              "background_image": {
                "uri":
-                 "https://betelgeuse.example.com/public/cred-background-de.png",
+                 "https://betelgeuse.example.com/background-de.png",
                "uri#integrity":
                  "sha256-9c/mAd0G1WaZOkU+lJNN/dACk3L+PmjZ5t0W5caxXfh="
              },
@@ -2995,7 +3004,7 @@ A.2.  Example Type Metadata
            "svg_templates": [
              {
                "uri":
-                 "https://betelgeuse.example.com/public/credential-german.svg",
+                 "https://betelgeuse.example.com/credential-de.svg",
                "uri#integrity":
                  "sha256-I4JcBGO7UfrkOBrsV7ytNJAfGuKLQh+e+Z31mc7iAb4=",
                "properties": {
@@ -3151,6 +3160,10 @@ Appendix C.  Document History
 
    *  more in Confirmation Claim Independence about the RFC7800 update
    *  more bcp 14 key word usage improvements
+   *  Shorten lines in the Type Metadata and SVG template examples that
+      exceeded the line length limit, fix a typo in the German
+      description in the Type Metadata example, and update the example
+      vct#integrity values accordingly
 
    -27
 
