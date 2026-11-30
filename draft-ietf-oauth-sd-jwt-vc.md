@@ -302,6 +302,10 @@ requested type.
 
 When the type in `vct` is derived from, extends, or is otherwise meant to be accepted
 as one or more general types, the Issuer SHOULD list those types in `aka_vcts`.
+An Issuer can omit such a type if the SD-JWT VC is not meant to be accepted as that
+type, for example when the type in `vct` extends another type only to inherit its
+Type Metadata. Holders and Verifiers requesting or expecting an omitted type do not
+treat the SD-JWT VC as being of that type.
 
 The content in (#example-with-aka-vcts) shows an excerpt of an Unsecured
 Payload using the `aka_vcts` claim to express this example.
@@ -482,7 +486,7 @@ This specification defines the following two mechanisms:
 
 - JWT VC Issuer Metadata: A mechanism to retrieve the Issuer's public key using web-based resolution. When the value of the `iss` claim of the Issuer-signed JWT is an HTTPS URI, the recipient obtains the public key using the keys from JWT VC Issuer Metadata as defined in (#jwt-vc-issuer-metadata).
 
-- Inline X.509 Certificates: A mechanism to retrieve the Issuer's public key using the X.509 certificate chain in the SD-JWT header. When the protected header of the Issuer-signed JWT contains the `x5c` parameter ([@!RFC7515, section 4.1.6]), the recipient uses the public key from the end-entity certificate of the certificates from that `x5c` header parameter and validates the X.509 certificate chain according to [@!RFC7515, section 4.1.6] and [@!RFC5280] against a trust anchor permitted for the Issuer according to policy (a certificate in the `x5c` header parameter is not a trust anchor merely because it is included there). In this case, the Issuer of the Verifiable Digital Credential is the subject of the end-entity certificate. An `iss` claim, if present, is not authenticated by this mechanism (see below); a recipient MAY reject an SD-JWT VC whose `iss` value is not bound to the end-entity certificate according to its policy, and Issuers using this mechanism SHOULD NOT include an `iss` claim without such a binding.
+- Inline X.509 Certificates: A mechanism to retrieve the Issuer's public key using the X.509 certificate chain in the SD-JWT header. When the protected header of the Issuer-signed JWT contains the `x5c` parameter ([@!RFC7515, section 4.1.6]), the recipient uses the public key from the end-entity certificate of the certificates from that `x5c` header parameter and validates the X.509 certificate chain according to [@!RFC7515, section 4.1.6] and [@!RFC5280] against a trust anchor permitted for the Issuer according to policy (a certificate in the `x5c` header parameter is not a trust anchor merely because it is included there). In this case, the Issuer of the Verifiable Digital Credential is the subject of the end-entity certificate. An `iss` claim, if present, is not authenticated by this mechanism (see below); a recipient MAY reject an SD-JWT VC whose `iss` value is not bound to the end-entity certificate according to its policy, and Issuers using this mechanism should not include an `iss` claim without such a binding.
 
 An SD-JWT VC can carry the inputs for more than one mechanism, for example both an HTTPS `iss` value and an `x5c` header parameter. The recipient's policy determines which mechanism applies to an Issuer; the SD-JWT VC does not. The Issuer is identified as defined by the mechanism in use. A recipient MUST NOT treat inputs of other mechanisms as identifying the Issuer unless its policy binds them to that identity, for example an `iss` value to the end-entity certificate through a Subject Alternative Name ([@!RFC5280, section 4.2.1.6]) or a configured mapping, and the recipient has verified that binding.
 
@@ -532,7 +536,7 @@ document or resource before processing it.
 Unless a document can be cached indefinitely based on integrity metadata as
 described in (#retrieval-from-local-cache), the freshness and reuse of
 retrieved documents and resources is governed by the HTTP caching model
-[@!RFC9111]. Issuers and Publishers SHOULD include an explicit freshness
+[@!RFC9111]. Issuers and Publishers should include an explicit freshness
 lifetime (e.g., a `Cache-Control: max-age` response directive) in their
 responses.
 
@@ -794,7 +798,7 @@ metadata uniquely identifies the content of the document, such a cache MAY be
 used regardless of any caching directives (such as `no-store`) in the HTTP
 response. Otherwise, the Consumer MUST determine how long the Type Metadata can
 be cached and reused according to the HTTP caching model defined in [@!RFC9111].
-Publishers SHOULD therefore include an explicit freshness lifetime (e.g., a
+Publishers should therefore include an explicit freshness lifetime (e.g., a
 `Cache-Control: max-age` response directive) in Type Metadata responses, as
 described in (#http-retrieval).
 
@@ -944,7 +948,7 @@ be used in any other part of the SVG template, e.g., in attributes or comments.
 A consuming application MUST ensure that all special characters in the claim
 values are properly escaped before inserting them into the SVG template.
 If invalid XML characters are present in the claim values, the consuming application
-SHOULD reject and not render the SVG template. At least the following characters MUST be escaped:
+should reject and not render the SVG template. At least the following characters MUST be escaped:
 
 - `&` as `&amp;`
 - `<` as `&lt;`
@@ -953,11 +957,11 @@ SHOULD reject and not render the SVG template. At least the following characters
 - `'` as `&apos;`
 
 If the `svg_id` is not present in the claim metadata, the consuming application
-SHOULD reject and not render the SVG template. If the `svg_id` is present in the
+should reject and not render the SVG template. If the `svg_id` is present in the
 claim metadata, but the claim is not present in the credential, the placeholder
 MUST be replaced with an empty string or a string appropriate to indicate that
 the value is absent. If the `path` of the claim metadata object selects more than
-one value, the consuming application SHOULD reject and not render the SVG template.
+one value, the consuming application should reject and not render the SVG template.
 
 The example in (#example-svg-template) shows a minimal SVG with one placeholder
 using the `svg_id` value `address_street_address` which is defined in the
@@ -1361,10 +1365,10 @@ The documents and resources defined in this specification are served over
 HTTPS and therefore also remain reachable by web browsers and other clients
 that do not implement this specification. To limit the risk of these documents
 and resources being misinterpreted or used as active content in such contexts
-(see Section 4.13 of [@?RFC9205]), Issuers and Publishers SHOULD include an
+(see Section 4.13 of [@?RFC9205]), Issuers and Publishers should include an
 `X-Content-Type-Options: nosniff` response header field to prevent clients
 from interpreting a response as a different media type than declared, and
-SHOULD include a restrictive `Content-Security-Policy` response header field
+should include a restrictive `Content-Security-Policy` response header field
 (e.g., `default-src 'none'`) so that content such as SVG templates is not
 granted access to active content capabilities when opened directly in a
 browser.
@@ -1407,8 +1411,8 @@ network issues or unavailability of a network connection due to offline usage of
 credentials, temporary server outages, or denial-of-service attacks on the
 metadata server.
 
-Consumers SHOULD therefore implement a local cache as described in
-(#retrieval-from-local-cache) if possible. Such a cache MAY be populated with metadata before
+Consumers should therefore implement a local cache as described in
+(#retrieval-from-local-cache) if possible. Such a cache can be populated with metadata before
 the credential is used.
 
 These measures allow the Consumers to continue to function even if
@@ -1453,13 +1457,13 @@ from, that type.
 
 Type Metadata associated with an SD-JWT VC, e.g., rendering metadata, is asserted by the Publisher of the Type Metadata and trust in this metadata depends on the trust relationship between its Publisher and the Consumer. A Consumer MUST NOT assume that Type Metadata is accurate or meaningful unless the Publisher is recognized as authoritative for the type in question.
 
-Ecosystems SHOULD define governance or accreditation mechanisms that specify which Publishers are authorized to provide Type Metadata for specific verifiable digital credential types and under what conditions such metadata can be relied upon.
+Ecosystems should define governance or accreditation mechanisms that specify which Publishers are authorized to provide Type Metadata for specific verifiable digital credential types and under what conditions such metadata can be relied upon.
 
-Consumers SHOULD treat with reduced trust any Type Metadata if the Publisher is not accredited or otherwise trusted within the applicable ecosystem.
+Consumers should treat with reduced trust any Type Metadata if the Publisher is not accredited or otherwise trusted within the applicable ecosystem.
 
 ## Use of Data URIs for Claim Types
 
-The use of data URIs allows embedding of data directly within credential payloads. Implementations SHOULD treat data URIs as untrusted input at the processing and rendering layer and apply appropriate validation and handling. Failure to properly escape, sanitize or constrain their use can lead to security issues such as unintended code execution, resource exhaustion, or misuse of embedded content. Implementations SHOULD restrict the set of accepted media types, enforce reasonable size and content limits, and avoid dereferencing or interpreting data URIs in ways that could execute or render active content, consistent with their overall security model.
+The use of data URIs allows embedding of data directly within credential payloads. Implementations should treat data URIs as untrusted input at the processing and rendering layer and apply appropriate validation and handling. Failure to properly escape, sanitize or constrain their use can lead to security issues such as unintended code execution, resource exhaustion, or misuse of embedded content. Implementations should restrict the set of accepted media types, enforce reasonable size and content limits, and avoid dereferencing or interpreting data URIs in ways that could execute or render active content, consistent with their overall security model.
 
 ## SVG Rendering {#svg-rendering-sec}
 
@@ -1524,7 +1528,7 @@ Issuers and not to retrieve associated metadata.
 Holders are similarly advised to exercise caution with SD-JWT VCs if they contain unexpected or easily correlatable information
 in the Issuer identifier.
 
-Another related concern arises from the use of confirmation methods in the cnf claim that involve retrieving key material from a remote source, especially if that source is controlled by the issuer. This includes, but is not limited to, the use of the x5u parameter in JWKs ([@!RFC7517, section 4.6]), the jku parameter ([@!RFC7800, section 3.5]), and cases where a URL is used in the kid parameter ([@!RFC7800, section 3.4]). Future confirmation methods may also introduce remote retrieval mechanisms. Issuers are advised not to issue SD-JWT VCs with such cnf methods, and Verifiers and Holders are advised not to follow or resolve remote references for key material in the cnf claim. Only confirmation methods that do not require remote retrieval of key material SHOULD be supported.
+Another related concern arises from the use of confirmation methods in the cnf claim that involve retrieving key material from a remote source, especially if that source is controlled by the issuer. This includes, but is not limited to, the use of the x5u parameter in JWKs ([@!RFC7517, section 4.6]), the jku parameter ([@!RFC7800, section 3.5]), and cases where a URL is used in the kid parameter ([@!RFC7800, section 3.4]). Future confirmation methods may also introduce remote retrieval mechanisms. Issuers are advised not to issue SD-JWT VCs with such cnf methods, and Verifiers and Holders are advised not to follow or resolve remote references for key material in the cnf claim. Only confirmation methods that do not require remote retrieval of key material should be supported.
 
 ## Privacy-Preserving Retrieval of Type Metadata {#privacy-preserving-retrieval-of-type-metadata}
 
@@ -1536,7 +1540,7 @@ The same applies to the retrieval of rendering resources such as logos,
 background images, and SVG templates referenced from Type Metadata as
 described in (#rendering-metadata).
 
-Consumers SHOULD prefer methods for retrieving Type Metadata and the resources
+Consumers should prefer methods for retrieving Type Metadata and the resources
 it references that do not leak information about the usage of a credential to
 third parties. The caching recommendations in (#robust-retrieval) apply and
 potentially identifying information about the Holder or Consumer should not
