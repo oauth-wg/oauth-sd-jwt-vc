@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-17T00:31:28.616430+00:00",
+  "timestamp": "2026-12-01T00:44:38.243719+00:00",
   "repo": "oauth-wg/oauth-sd-jwt-vc",
   "labels": [
     {
@@ -35662,6 +35662,227 @@
           "createdAt": "2026-11-13T17:43:51Z",
           "updatedAt": "2026-11-13T17:43:51Z",
           "comments": []
+        }
+      ]
+    },
+    {
+      "number": 458,
+      "id": "PR_kwDOJbVClc8AAAABTAtSYw",
+      "title": "Lowercase a number of SHOULDs",
+      "url": "https://github.com/oauth-wg/oauth-sd-jwt-vc/pull/458",
+      "state": "MERGED",
+      "author": "bc-pi",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "Lowercase a number of SHOULDs, motivated by https://datatracker.ietf.org/doc/statement-iesg-statement-on-clarifying-the-use-of-bcp-14-key-words/ and the responsible AD pointing it out again",
+      "createdAt": "2026-11-30T17:56:14Z",
+      "updatedAt": "2026-11-30T21:22:54Z",
+      "baseRepository": "oauth-wg/oauth-sd-jwt-vc",
+      "baseRefName": "main",
+      "baseRefOid": "1791ae36e117636168771058ff79923970d0d318",
+      "headRepository": "oauth-wg/oauth-sd-jwt-vc",
+      "headRefName": "more-on-the-statement-iesg-statement-on-clarifying-the-use-of-bcp-14-key-words",
+      "headRefOid": "5b7c7b9d046cfd4bb49b6f4236b76962079f8042",
+      "closedAt": "2026-11-30T21:22:54Z",
+      "mergedAt": "2026-11-30T21:22:54Z",
+      "mergedBy": "bc-pi",
+      "mergeCommit": {
+        "oid": "5d09021307a867331e1485d5994bb4fd81b5e500"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOJbVClc8AAAABbM_arg",
+          "commit": {
+            "abbreviatedOid": "392c8a8"
+          },
+          "author": "awoie",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "Generally looks good to me, but I have two suggestions.",
+          "createdAt": "2026-11-30T21:04:46Z",
+          "updatedAt": "2026-11-30T21:06:42Z",
+          "comments": [
+            {
+              "originalPosition": 5,
+              "body": "This is the one I'd keep as a key word. Deb's rule was lower case if it is not an interoperability concern, and this one is: type matching in the layers above works from `vct` and `aka_vcts` only, so whether a general type is listed decides whether the credential matches. WG10 asked for the SHOULD in #442. I'd keep it and say when an Issuer can leave a type out, which is what Deb asked for:\r\n\r\n```suggestion\r\nas one or more general types, the Issuer SHOULD list those types in `aka_vcts`.\r\nAn Issuer can omit such a type if the SD-JWT VC is not meant to be accepted as that\r\ntype, for example when the type in `vct` extends another type only to inherit its\r\nType Metadata. Holders and Verifiers requesting or expecting an omitted type do not\r\ntreat the SD-JWT VC as being of that type.\r\n```\r\n",
+              "createdAt": "2026-11-30T21:04:46Z",
+              "updatedAt": "2026-11-30T21:05:21Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOJbVClc8AAAABbNAs6g",
+          "commit": {
+            "abbreviatedOid": "392c8a8"
+          },
+          "author": "awoie",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-11-30T21:06:19Z",
+          "updatedAt": "2026-11-30T21:06:20Z",
+          "comments": [
+            {
+              "originalPosition": 77,
+              "body": "Nit: this one already says when (\"if possible\"), and the next sentence has a MAY about the same cache, so the lower-case \"should\" reads oddly next to it. I'd leave it as it was.\r\n\r\n```suggestion\r\nConsumers SHOULD therefore implement a local cache as described in\r\n```\r\n",
+              "createdAt": "2026-11-30T21:06:19Z",
+              "updatedAt": "2026-11-30T21:06:21Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOJbVClc8AAAABbNCllg",
+          "commit": {
+            "abbreviatedOid": "392c8a8"
+          },
+          "author": "bc-pi",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-11-30T21:08:33Z",
+          "updatedAt": "2026-11-30T21:08:34Z",
+          "comments": [
+            {
+              "originalPosition": 78,
+              "body": "```suggestion\n(#retrieval-from-local-cache) if possible. Such a cache can be populated with metadata before\n```",
+              "createdAt": "2026-11-30T21:08:34Z",
+              "updatedAt": "2026-11-30T21:08:34Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOJbVClc8AAAABbND0uA",
+          "commit": {
+            "abbreviatedOid": "25ea15f"
+          },
+          "author": "bc-pi",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-11-30T21:10:11Z",
+          "updatedAt": "2026-11-30T21:10:11Z",
+          "comments": [
+            {
+              "originalPosition": 77,
+              "body": "I changed that MAY to can ",
+              "createdAt": "2026-11-30T21:10:11Z",
+              "updatedAt": "2026-11-30T21:10:11Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 459,
+      "id": "PR_kwDOJbVClc8AAAABTDlXfA",
+      "title": "Make the Type Metadata and SVG examples fit the line length, fix a typo",
+      "url": "https://github.com/oauth-wg/oauth-sd-jwt-vc/pull/459",
+      "state": "MERGED",
+      "author": "awoie",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "Editorial, for -28. No change to requirements. Independent of #458; the two merge in either order.\n\n- Eleven lines in the Type Metadata examples (5.1 and A.2) and in the SVG example were longer than the 72 columns of the text format and ran out of the box in the HTML. They are wrapped. Where a single string was too long, the example value is shorter: resource URLs without `/public` and with shorter file names, descriptions without \"on Betelgeuse\".\n- A.2: the German description has read \"Ldungsnachweis\" since #419.\n- The `vct#integrity` example values in 5.1 and A.2 are recomputed for the changed documents: SHA-256 over the document as shown, with a trailing newline. That method reproduces the -27 value in 5.1; the -27 value in A.2 did not match its document.\n",
+      "createdAt": "2026-11-30T21:08:55Z",
+      "updatedAt": "2026-11-30T21:59:46Z",
+      "baseRepository": "oauth-wg/oauth-sd-jwt-vc",
+      "baseRefName": "main",
+      "baseRefOid": "1791ae36e117636168771058ff79923970d0d318",
+      "headRepository": "oauth-wg/oauth-sd-jwt-vc",
+      "headRefName": "examples-line-length",
+      "headRefOid": "354c31bdcee5d8250d0c769fc52b13bbbbb6ed37",
+      "closedAt": "2026-11-30T21:59:46Z",
+      "mergedAt": "2026-11-30T21:59:46Z",
+      "mergedBy": "bc-pi",
+      "mergeCommit": {
+        "oid": "f6c572dc53b2ce7c4858c6856c3fe952f5277225"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOJbVClc8AAAABbNe_Uw",
+          "commit": {
+            "abbreviatedOid": "354c31b"
+          },
+          "author": "bc-pi",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-11-30T21:40:10Z",
+          "updatedAt": "2026-11-30T21:40:10Z",
+          "comments": []
+        }
+      ]
+    },
+    {
+      "number": 460,
+      "id": "PR_kwDOJbVClc8AAAABTEbO6A",
+      "title": "more in Confirmation Claim Independence about the RFC7800 update",
+      "url": "https://github.com/oauth-wg/oauth-sd-jwt-vc/pull/460",
+      "state": "MERGED",
+      "author": "bc-pi",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "",
+      "createdAt": "2026-11-30T22:10:01Z",
+      "updatedAt": "2026-11-30T23:01:46Z",
+      "baseRepository": "oauth-wg/oauth-sd-jwt-vc",
+      "baseRefName": "main",
+      "baseRefOid": "f6c572dc53b2ce7c4858c6856c3fe952f5277225",
+      "headRepository": "oauth-wg/oauth-sd-jwt-vc",
+      "headRefName": "7800why",
+      "headRefOid": "9d9e5e99fe80e405365e2cc29106d4e94980b50c",
+      "closedAt": "2026-11-30T23:01:46Z",
+      "mergedAt": "2026-11-30T23:01:46Z",
+      "mergedBy": "bc-pi",
+      "mergeCommit": {
+        "oid": "f8411d16105594ce85f0dbed030f1bcdcaf45023"
+      },
+      "comments": [
+        {
+          "author": "bc-pi",
+          "authorAssociation": "COLLABORATOR",
+          "body": "nit and conflicts fixed ",
+          "createdAt": "2026-11-30T22:59:23Z",
+          "updatedAt": "2026-11-30T22:59:23Z"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "PRR_kwDOJbVClc8AAAABbOObvQ",
+          "commit": {
+            "abbreviatedOid": "dec777a"
+          },
+          "author": "awoie",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "Looks good. Needs a merge of main: the -28 history entry conflicts with the one from #459. Nit: \"an `x5c`\".",
+          "createdAt": "2026-11-30T22:37:04Z",
+          "updatedAt": "2026-11-30T22:37:04Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOJbVClc8AAAABbOc8Jw",
+          "commit": {
+            "abbreviatedOid": "dec777a"
+          },
+          "author": "bc-pi",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-11-30T22:57:18Z",
+          "updatedAt": "2026-11-30T22:57:18Z",
+          "comments": [
+            {
+              "originalPosition": 15,
+              "body": "```suggestion\nThe issuer of a JWT might be conveyed by other means, such as the subject of the end-entity certificate in an `x5c` header parameter, or might be implied by the context of the protocol in which the JWT is used, for example, a JWT-based OAuth access token issued for use at a resource server that only accepts access tokens issued by a single authorization server.\n```",
+              "createdAt": "2026-11-30T22:57:18Z",
+              "updatedAt": "2026-11-30T22:57:18Z"
+            }
+          ]
         }
       ]
     }
